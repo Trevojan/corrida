@@ -1,0 +1,81 @@
+﻿namespace CorridaApp.Views
+{
+	partial class Limpar
+	{
+		/// <summary> 
+		/// Variável de designer necessária.
+		/// </summary>
+		private System.ComponentModel.IContainer components = null;
+
+		/// <summary> 
+		/// Limpar os recursos que estão sendo usados.
+		/// </summary>
+		/// <param name="disposing">true se for necessário descartar os recursos gerenciados; caso contrário, false.</param>
+		protected override void Dispose(bool disposing)
+		{
+			if (disposing && (components != null))
+			{
+				components.Dispose();
+			}
+			base.Dispose(disposing);
+		}
+
+		#region Código gerado pelo Designer de Componentes
+
+		/// <summary> 
+		/// Método necessário para suporte ao Designer - não modifique 
+		/// o conteúdo deste método com o editor de código.
+		/// </summary>
+		private void InitializeComponent()
+		{
+			lDel = new Label();
+			bDelOk = new Button();
+			bDelNo = new Button();
+			SuspendLayout();
+			// 
+			// lDel
+			// 
+			lDel.Location = new Point(0, 0);
+			lDel.Name = "lDel";
+			lDel.Size = new Size(160, 49);
+			lDel.TabIndex = 0;
+			lDel.Text = "DESEJA REALMENTE LIMPAR TODOS OS DADOS?";
+			lDel.TextAlign = ContentAlignment.MiddleCenter;
+			// 
+			// bDelOk
+			// 
+			bDelOk.Location = new Point(3, 63);
+			bDelOk.Name = "bDelOk";
+			bDelOk.Size = new Size(65, 32);
+			bDelOk.TabIndex = 1;
+			bDelOk.Text = "SIM";
+			bDelOk.UseVisualStyleBackColor = true;
+			// 
+			// bDelNo
+			// 
+			bDelNo.Location = new Point(95, 63);
+			bDelNo.Name = "bDelNo";
+			bDelNo.Size = new Size(65, 32);
+			bDelNo.TabIndex = 1;
+			bDelNo.Text = "NÃO";
+			bDelNo.UseVisualStyleBackColor = true;
+			// 
+			// Limpar
+			// 
+			AutoScaleDimensions = new SizeF(7F, 15F);
+			AutoScaleMode = AutoScaleMode.Font;
+			Controls.Add(bDelNo);
+			Controls.Add(bDelOk);
+			Controls.Add(lDel);
+			Name = "Limpar";
+			Size = new Size(163, 103);
+			ResumeLayout(false);
+		}
+
+		#endregion
+
+		private Label lDel;
+		private Button bDelOk;
+		private Button bDelNo;
+	}
+}
