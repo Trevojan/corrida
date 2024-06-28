@@ -20,244 +20,254 @@
 			base.Dispose(disposing);
 		}
 
-		#region Código gerado pelo Designer de Componentes
+        #region Código gerado pelo Designer de Componentes
 
-		/// <summary> 
-		/// Método necessário para suporte ao Designer - não modifique 
-		/// o conteúdo deste método com o editor de código.
-		/// </summary>
-		private void InitializeComponent()
-		{
-			txtPiloto = new TextBox();
-			bAddPiloto = new Button();
-			listPilotos = new ListBox();
-			bEditPiloto = new Button();
-			bDelPiloto = new Button();
-			tabPrincipal = new TabControl();
-			tabpEquipes = new TabPage();
-			tabpCarros = new TabPage();
-			tabpPilotos = new TabPage();
-			txtCarro = new TextBox();
-			bDelCarro = new Button();
-			bAddCarro = new Button();
-			bEditCarro = new Button();
-			listCarros = new ListBox();
-			txtEquipe = new TextBox();
-			bDelEquipe = new Button();
-			bAddEquipe = new Button();
-			bEditEquipe = new Button();
-			listEquipes = new ListBox();
-			tabPrincipal.SuspendLayout();
-			tabpEquipes.SuspendLayout();
-			tabpCarros.SuspendLayout();
-			tabpPilotos.SuspendLayout();
-			SuspendLayout();
-			// 
-			// txtPiloto
-			// 
-			txtPiloto.Location = new Point(4, 5);
-			txtPiloto.Name = "txtPiloto";
-			txtPiloto.Size = new Size(218, 23);
-			txtPiloto.TabIndex = 0;
-			// 
-			// bAddPiloto
-			// 
-			bAddPiloto.Location = new Point(228, 5);
-			bAddPiloto.Name = "bAddPiloto";
-			bAddPiloto.Size = new Size(85, 23);
-			bAddPiloto.TabIndex = 1;
-			bAddPiloto.Text = "Adicionar";
-			bAddPiloto.UseVisualStyleBackColor = true;
-			// 
-			// listPilotos
-			// 
-			listPilotos.FormattingEnabled = true;
-			listPilotos.ItemHeight = 15;
-			listPilotos.Location = new Point(4, 34);
-			listPilotos.Name = "listPilotos";
-			listPilotos.Size = new Size(218, 184);
-			listPilotos.TabIndex = 2;
-			// 
-			// bEditPiloto
-			// 
-			bEditPiloto.Location = new Point(228, 34);
-			bEditPiloto.Name = "bEditPiloto";
-			bEditPiloto.Size = new Size(85, 23);
-			bEditPiloto.TabIndex = 3;
-			bEditPiloto.Text = "Alterar";
-			bEditPiloto.UseVisualStyleBackColor = true;
-			// 
-			// bDelPiloto
-			// 
-			bDelPiloto.Location = new Point(228, 63);
-			bDelPiloto.Name = "bDelPiloto";
-			bDelPiloto.Size = new Size(85, 23);
-			bDelPiloto.TabIndex = 4;
-			bDelPiloto.Text = "Excluir";
-			bDelPiloto.UseVisualStyleBackColor = true;
-			// 
-			// tabPrincipal
-			// 
-			tabPrincipal.Controls.Add(tabpEquipes);
-			tabPrincipal.Controls.Add(tabpCarros);
-			tabPrincipal.Controls.Add(tabpPilotos);
-			tabPrincipal.Location = new Point(3, 3);
-			tabPrincipal.Name = "tabPrincipal";
-			tabPrincipal.SelectedIndex = 0;
-			tabPrincipal.Size = new Size(324, 250);
-			tabPrincipal.TabIndex = 5;
-			// 
-			// tabpEquipes
-			// 
-			tabpEquipes.Controls.Add(txtEquipe);
-			tabpEquipes.Controls.Add(bDelEquipe);
-			tabpEquipes.Controls.Add(bAddEquipe);
-			tabpEquipes.Controls.Add(bEditEquipe);
-			tabpEquipes.Controls.Add(listEquipes);
-			tabpEquipes.Location = new Point(4, 24);
-			tabpEquipes.Name = "tabpEquipes";
-			tabpEquipes.Padding = new Padding(3);
-			tabpEquipes.Size = new Size(316, 222);
-			tabpEquipes.TabIndex = 0;
-			tabpEquipes.Text = "Equipes";
-			tabpEquipes.UseVisualStyleBackColor = true;
-			// 
-			// tabpCarros
-			// 
-			tabpCarros.Controls.Add(txtCarro);
-			tabpCarros.Controls.Add(bDelCarro);
-			tabpCarros.Controls.Add(bAddCarro);
-			tabpCarros.Controls.Add(bEditCarro);
-			tabpCarros.Controls.Add(listCarros);
-			tabpCarros.Location = new Point(4, 24);
-			tabpCarros.Name = "tabpCarros";
-			tabpCarros.Padding = new Padding(3);
-			tabpCarros.Size = new Size(316, 222);
-			tabpCarros.TabIndex = 1;
-			tabpCarros.Text = "Carros";
-			tabpCarros.UseVisualStyleBackColor = true;
-			// 
-			// tabpPilotos
-			// 
-			tabpPilotos.Controls.Add(txtPiloto);
-			tabpPilotos.Controls.Add(bDelPiloto);
-			tabpPilotos.Controls.Add(bAddPiloto);
-			tabpPilotos.Controls.Add(bEditPiloto);
-			tabpPilotos.Controls.Add(listPilotos);
-			tabpPilotos.Location = new Point(4, 24);
-			tabpPilotos.Name = "tabpPilotos";
-			tabpPilotos.Padding = new Padding(3);
-			tabpPilotos.Size = new Size(316, 222);
-			tabpPilotos.TabIndex = 2;
-			tabpPilotos.Text = "Pilotos";
-			tabpPilotos.UseVisualStyleBackColor = true;
-			// 
-			// txtCarro
-			// 
-			txtCarro.Location = new Point(4, 5);
-			txtCarro.Name = "txtCarro";
-			txtCarro.Size = new Size(218, 23);
-			txtCarro.TabIndex = 5;
-			// 
-			// bDelCarro
-			// 
-			bDelCarro.Location = new Point(228, 63);
-			bDelCarro.Name = "bDelCarro";
-			bDelCarro.Size = new Size(85, 23);
-			bDelCarro.TabIndex = 9;
-			bDelCarro.Text = "Excluir";
-			bDelCarro.UseVisualStyleBackColor = true;
-			// 
-			// bAddCarro
-			// 
-			bAddCarro.Location = new Point(228, 5);
-			bAddCarro.Name = "bAddCarro";
-			bAddCarro.Size = new Size(85, 23);
-			bAddCarro.TabIndex = 6;
-			bAddCarro.Text = "Adicionar";
-			bAddCarro.UseVisualStyleBackColor = true;
-			// 
-			// bEditCarro
-			// 
-			bEditCarro.Location = new Point(228, 34);
-			bEditCarro.Name = "bEditCarro";
-			bEditCarro.Size = new Size(85, 23);
-			bEditCarro.TabIndex = 8;
-			bEditCarro.Text = "Alterar";
-			bEditCarro.UseVisualStyleBackColor = true;
-			// 
-			// listCarros
-			// 
-			listCarros.FormattingEnabled = true;
-			listCarros.ItemHeight = 15;
-			listCarros.Location = new Point(4, 34);
-			listCarros.Name = "listCarros";
-			listCarros.Size = new Size(218, 184);
-			listCarros.TabIndex = 7;
-			// 
-			// txtEquipe
-			// 
-			txtEquipe.Location = new Point(4, 5);
-			txtEquipe.Name = "txtEquipe";
-			txtEquipe.Size = new Size(218, 23);
-			txtEquipe.TabIndex = 5;
-			// 
-			// bDelEquipe
-			// 
-			bDelEquipe.Location = new Point(228, 63);
-			bDelEquipe.Name = "bDelEquipe";
-			bDelEquipe.Size = new Size(85, 23);
-			bDelEquipe.TabIndex = 9;
-			bDelEquipe.Text = "Excluir";
-			bDelEquipe.UseVisualStyleBackColor = true;
-			// 
-			// bAddEquipe
-			// 
-			bAddEquipe.Location = new Point(228, 5);
-			bAddEquipe.Name = "bAddEquipe";
-			bAddEquipe.Size = new Size(85, 23);
-			bAddEquipe.TabIndex = 6;
-			bAddEquipe.Text = "Adicionar";
-			bAddEquipe.UseVisualStyleBackColor = true;
-			// 
-			// bEditEquipe
-			// 
-			bEditEquipe.Location = new Point(228, 34);
-			bEditEquipe.Name = "bEditEquipe";
-			bEditEquipe.Size = new Size(85, 23);
-			bEditEquipe.TabIndex = 8;
-			bEditEquipe.Text = "Alterar";
-			bEditEquipe.UseVisualStyleBackColor = true;
-			// 
-			// listEquipes
-			// 
-			listEquipes.FormattingEnabled = true;
-			listEquipes.ItemHeight = 15;
-			listEquipes.Location = new Point(4, 34);
-			listEquipes.Name = "listEquipes";
-			listEquipes.Size = new Size(218, 184);
-			listEquipes.TabIndex = 7;
-			// 
-			// NovaEquipe
-			// 
-			AutoScaleDimensions = new SizeF(7F, 15F);
-			AutoScaleMode = AutoScaleMode.Font;
-			Controls.Add(tabPrincipal);
-			Name = "NovaEquipe";
-			Size = new Size(327, 253);
-			tabPrincipal.ResumeLayout(false);
-			tabpEquipes.ResumeLayout(false);
-			tabpEquipes.PerformLayout();
-			tabpCarros.ResumeLayout(false);
-			tabpCarros.PerformLayout();
-			tabpPilotos.ResumeLayout(false);
-			tabpPilotos.PerformLayout();
-			ResumeLayout(false);
-		}
+        /// <summary> 
+        /// Método necessário para suporte ao Designer - não modifique 
+        /// o conteúdo deste método com o editor de código.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            txtPiloto = new TextBox();
+            bAddPiloto = new Button();
+            listPilotos = new ListBox();
+            bEditPiloto = new Button();
+            bDelPiloto = new Button();
+            tabPrincipal = new TabControl();
+            tabpEquipes = new TabPage();
+            txtEquipe = new TextBox();
+            bDelEquipe = new Button();
+            bAddEquipe = new Button();
+            bEditEquipe = new Button();
+            listEquipes = new ListBox();
+            tabpCarros = new TabPage();
+            txtCarro = new TextBox();
+            bDelCarro = new Button();
+            bAddCarro = new Button();
+            bEditCarro = new Button();
+            listCarros = new ListBox();
+            tabpPilotos = new TabPage();
+            tabPrincipal.SuspendLayout();
+            tabpEquipes.SuspendLayout();
+            tabpCarros.SuspendLayout();
+            tabpPilotos.SuspendLayout();
+            SuspendLayout();
+            // 
+            // txtPiloto
+            // 
+            txtPiloto.Location = new Point(4, 5);
+            txtPiloto.Name = "txtPiloto";
+            txtPiloto.Size = new Size(218, 23);
+            txtPiloto.TabIndex = 0;
+            // 
+            // bAddPiloto
+            // 
+            bAddPiloto.BackColor = Color.LightSkyBlue;
+            bAddPiloto.Location = new Point(228, 5);
+            bAddPiloto.Name = "bAddPiloto";
+            bAddPiloto.Size = new Size(85, 23);
+            bAddPiloto.TabIndex = 1;
+            bAddPiloto.Text = "Adicionar";
+            bAddPiloto.UseVisualStyleBackColor = false;
+            // 
+            // listPilotos
+            // 
+            listPilotos.FormattingEnabled = true;
+            listPilotos.ItemHeight = 15;
+            listPilotos.Location = new Point(4, 34);
+            listPilotos.Name = "listPilotos";
+            listPilotos.Size = new Size(218, 184);
+            listPilotos.TabIndex = 2;
+            // 
+            // bEditPiloto
+            // 
+            bEditPiloto.BackColor = Color.LightSkyBlue;
+            bEditPiloto.Location = new Point(228, 34);
+            bEditPiloto.Name = "bEditPiloto";
+            bEditPiloto.Size = new Size(85, 23);
+            bEditPiloto.TabIndex = 3;
+            bEditPiloto.Text = "Alterar";
+            bEditPiloto.UseVisualStyleBackColor = false;
+            // 
+            // bDelPiloto
+            // 
+            bDelPiloto.BackColor = Color.LightSkyBlue;
+            bDelPiloto.Location = new Point(228, 63);
+            bDelPiloto.Name = "bDelPiloto";
+            bDelPiloto.Size = new Size(85, 23);
+            bDelPiloto.TabIndex = 4;
+            bDelPiloto.Text = "Excluir";
+            bDelPiloto.UseVisualStyleBackColor = false;
+            // 
+            // tabPrincipal
+            // 
+            tabPrincipal.Controls.Add(tabpEquipes);
+            tabPrincipal.Controls.Add(tabpCarros);
+            tabPrincipal.Controls.Add(tabpPilotos);
+            tabPrincipal.Location = new Point(63, 20);
+            tabPrincipal.Name = "tabPrincipal";
+            tabPrincipal.SelectedIndex = 0;
+            tabPrincipal.Size = new Size(324, 250);
+            tabPrincipal.TabIndex = 5;
+            // 
+            // tabpEquipes
+            // 
+            tabpEquipes.BackColor = Color.Azure;
+            tabpEquipes.Controls.Add(txtEquipe);
+            tabpEquipes.Controls.Add(bDelEquipe);
+            tabpEquipes.Controls.Add(bAddEquipe);
+            tabpEquipes.Controls.Add(bEditEquipe);
+            tabpEquipes.Controls.Add(listEquipes);
+            tabpEquipes.Location = new Point(4, 24);
+            tabpEquipes.Name = "tabpEquipes";
+            tabpEquipes.Padding = new Padding(3);
+            tabpEquipes.Size = new Size(316, 222);
+            tabpEquipes.TabIndex = 0;
+            tabpEquipes.Text = "Equipes";
+            // 
+            // txtEquipe
+            // 
+            txtEquipe.Location = new Point(4, 5);
+            txtEquipe.Name = "txtEquipe";
+            txtEquipe.Size = new Size(218, 23);
+            txtEquipe.TabIndex = 5;
+            // 
+            // bDelEquipe
+            // 
+            bDelEquipe.BackColor = Color.LightSkyBlue;
+            bDelEquipe.Location = new Point(228, 63);
+            bDelEquipe.Name = "bDelEquipe";
+            bDelEquipe.Size = new Size(85, 23);
+            bDelEquipe.TabIndex = 9;
+            bDelEquipe.Text = "Excluir";
+            bDelEquipe.UseVisualStyleBackColor = false;
+            // 
+            // bAddEquipe
+            // 
+            bAddEquipe.BackColor = Color.LightSkyBlue;
+            bAddEquipe.Location = new Point(228, 5);
+            bAddEquipe.Name = "bAddEquipe";
+            bAddEquipe.Size = new Size(85, 23);
+            bAddEquipe.TabIndex = 6;
+            bAddEquipe.Text = "Adicionar";
+            bAddEquipe.UseVisualStyleBackColor = false;
+            // 
+            // bEditEquipe
+            // 
+            bEditEquipe.BackColor = Color.LightSkyBlue;
+            bEditEquipe.Location = new Point(228, 34);
+            bEditEquipe.Name = "bEditEquipe";
+            bEditEquipe.Size = new Size(85, 23);
+            bEditEquipe.TabIndex = 8;
+            bEditEquipe.Text = "Alterar";
+            bEditEquipe.UseVisualStyleBackColor = false;
+            // 
+            // listEquipes
+            // 
+            listEquipes.FormattingEnabled = true;
+            listEquipes.ItemHeight = 15;
+            listEquipes.Location = new Point(4, 34);
+            listEquipes.Name = "listEquipes";
+            listEquipes.Size = new Size(218, 184);
+            listEquipes.TabIndex = 7;
+            // 
+            // tabpCarros
+            // 
+            tabpCarros.BackColor = Color.Azure;
+            tabpCarros.Controls.Add(txtCarro);
+            tabpCarros.Controls.Add(bDelCarro);
+            tabpCarros.Controls.Add(bAddCarro);
+            tabpCarros.Controls.Add(bEditCarro);
+            tabpCarros.Controls.Add(listCarros);
+            tabpCarros.Location = new Point(4, 24);
+            tabpCarros.Name = "tabpCarros";
+            tabpCarros.Padding = new Padding(3);
+            tabpCarros.Size = new Size(316, 222);
+            tabpCarros.TabIndex = 1;
+            tabpCarros.Text = "Carros";
+            // 
+            // txtCarro
+            // 
+            txtCarro.Location = new Point(4, 5);
+            txtCarro.Name = "txtCarro";
+            txtCarro.Size = new Size(218, 23);
+            txtCarro.TabIndex = 5;
+            // 
+            // bDelCarro
+            // 
+            bDelCarro.BackColor = Color.LightSkyBlue;
+            bDelCarro.Location = new Point(228, 63);
+            bDelCarro.Name = "bDelCarro";
+            bDelCarro.Size = new Size(85, 23);
+            bDelCarro.TabIndex = 9;
+            bDelCarro.Text = "Excluir";
+            bDelCarro.UseVisualStyleBackColor = false;
+            // 
+            // bAddCarro
+            // 
+            bAddCarro.BackColor = Color.LightSkyBlue;
+            bAddCarro.Location = new Point(228, 5);
+            bAddCarro.Name = "bAddCarro";
+            bAddCarro.Size = new Size(85, 23);
+            bAddCarro.TabIndex = 6;
+            bAddCarro.Text = "Adicionar";
+            bAddCarro.UseVisualStyleBackColor = false;
+            // 
+            // bEditCarro
+            // 
+            bEditCarro.BackColor = Color.LightSkyBlue;
+            bEditCarro.Location = new Point(228, 34);
+            bEditCarro.Name = "bEditCarro";
+            bEditCarro.Size = new Size(85, 23);
+            bEditCarro.TabIndex = 8;
+            bEditCarro.Text = "Alterar";
+            bEditCarro.UseVisualStyleBackColor = false;
+            // 
+            // listCarros
+            // 
+            listCarros.FormattingEnabled = true;
+            listCarros.ItemHeight = 15;
+            listCarros.Location = new Point(4, 34);
+            listCarros.Name = "listCarros";
+            listCarros.Size = new Size(218, 184);
+            listCarros.TabIndex = 7;
+            // 
+            // tabpPilotos
+            // 
+            tabpPilotos.BackColor = Color.Azure;
+            tabpPilotos.Controls.Add(txtPiloto);
+            tabpPilotos.Controls.Add(bDelPiloto);
+            tabpPilotos.Controls.Add(bAddPiloto);
+            tabpPilotos.Controls.Add(bEditPiloto);
+            tabpPilotos.Controls.Add(listPilotos);
+            tabpPilotos.Location = new Point(4, 24);
+            tabpPilotos.Name = "tabpPilotos";
+            tabpPilotos.Padding = new Padding(3);
+            tabpPilotos.Size = new Size(316, 222);
+            tabpPilotos.TabIndex = 2;
+            tabpPilotos.Text = "Pilotos";
+            // 
+            // Novo
+            // 
+            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.LightSkyBlue;
+            Controls.Add(tabPrincipal);
+            Name = "Novo";
+            Size = new Size(462, 294);
+            tabPrincipal.ResumeLayout(false);
+            tabpEquipes.ResumeLayout(false);
+            tabpEquipes.PerformLayout();
+            tabpCarros.ResumeLayout(false);
+            tabpCarros.PerformLayout();
+            tabpPilotos.ResumeLayout(false);
+            tabpPilotos.PerformLayout();
+            ResumeLayout(false);
+        }
 
-		#endregion
+        #endregion
 
-		private TextBox txtPiloto;
+        private TextBox txtPiloto;
 		private Button bAddPiloto;
 		private ListBox listPilotos;
 		private Button bEditPiloto;

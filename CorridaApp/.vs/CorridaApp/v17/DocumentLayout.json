@@ -1,10 +1,22 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\eros_benkert\\source\\repos\\corrida\\CorridaApp\\",
+  "WorkspaceRootPath": "D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4D9E7275-EF08-4FC9-8B2C-AA2F5923C027}|CorridaApp.csproj|c:\\users\\eros_benkert\\source\\repos\\corrida\\corridaapp\\views\\acao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{4D9E7275-EF08-4FC9-8B2C-AA2F5923C027}|CorridaApp.csproj|solutionrelative:views\\acao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{4D9E7275-EF08-4FC9-8B2C-AA2F5923C027}|CorridaApp.csproj|d:\\users\\eros_benkert\\documents\\github\\corrida\\corridaapp\\views\\principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D9E7275-EF08-4FC9-8B2C-AA2F5923C027}|CorridaApp.csproj|solutionrelative:views\\principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D9E7275-EF08-4FC9-8B2C-AA2F5923C027}|CorridaApp.csproj|d:\\users\\eros_benkert\\documents\\github\\corrida\\corridaapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D9E7275-EF08-4FC9-8B2C-AA2F5923C027}|CorridaApp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D9E7275-EF08-4FC9-8B2C-AA2F5923C027}|CorridaApp.csproj|d:\\users\\eros_benkert\\documents\\github\\corrida\\corridaapp\\controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D9E7275-EF08-4FC9-8B2C-AA2F5923C027}|CorridaApp.csproj|solutionrelative:controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D9E7275-EF08-4FC9-8B2C-AA2F5923C027}|CorridaApp.csproj|d:\\users\\eros_benkert\\documents\\github\\corrida\\corridaapp\\views\\principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4D9E7275-EF08-4FC9-8B2C-AA2F5923C027}|CorridaApp.csproj|solutionrelative:views\\principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,22 +26,65 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
             },
             {
+              "$type": "Bookmark",
+              "Name": "ST:20:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-28T19:22:36.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Controller.cs",
+              "DocumentMoniker": "D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\Controller.cs",
+              "RelativeDocumentMoniker": "Controller.cs",
+              "ToolTip": "D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\Controller.cs",
+              "RelativeToolTip": "Controller.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-28T19:22:33.395Z",
+              "EditorCaption": ""
+            },
+            {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Acao.cs [Projeto]",
-              "DocumentMoniker": "C:\\Users\\eros_benkert\\source\\repos\\corrida\\CorridaApp\\Views\\Acao.cs",
-              "RelativeDocumentMoniker": "Views\\Acao.cs",
-              "ToolTip": "C:\\Users\\eros_benkert\\source\\repos\\corrida\\CorridaApp\\Views\\Acao.cs [Projeto]",
-              "RelativeToolTip": "Views\\Acao.cs [Projeto]",
+              "Title": "Principal.cs",
+              "DocumentMoniker": "D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\Views\\Principal.cs",
+              "RelativeDocumentMoniker": "Views\\Principal.cs",
+              "ToolTip": "D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\Views\\Principal.cs",
+              "RelativeToolTip": "Views\\Principal.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAswA0AAAAMAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-06-21T21:55:33.874Z",
+              "WhenOpened": "2024-06-28T19:03:26.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Principal.cs [Projeto]",
+              "DocumentMoniker": "D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\Views\\Principal.cs",
+              "RelativeDocumentMoniker": "Views\\Principal.cs",
+              "ToolTip": "D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\Views\\Principal.cs [Projeto]",
+              "RelativeToolTip": "Views\\Principal.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-28T18:29:13.439Z",
               "EditorCaption": " [Projeto]"
             }
           ]

@@ -1,15 +1,25 @@
+using CorridaApp.Views;
+
 namespace CorridaApp
 {
-	public partial class Principal : Form
-	{
-		public Principal()
-		{
-			InitializeComponent();
-		}
+    public partial class Principal : Form
+    {
+        public Principal()
+        {
+            InitializeComponent();
+        }
 
-		private void openFileDialog1_FileOk(object sender, System.ComponentModel.CancelEventArgs e)
-		{
+        private void bAddInfo_Click(object sender, EventArgs e)
+        {
+            
+        }
 
-		}
-	}
+        private void bAcao_Click(object sender, EventArgs e)
+        {
+            _ = new Principal
+            { Visible = false };
+            var F = new Acao();
+                F .ShowDialog();
+        }
+    }
 }

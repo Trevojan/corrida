@@ -4,9 +4,6 @@
     <Compile Update="Views\Acao.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="Views\Importar.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
     <Compile Update="Views\Limpar.cs">
       <SubType>UserControl</SubType>
     </Compile>
