@@ -10,9 +10,9 @@ using System.Windows.Forms;
 
 namespace CorridaApp.Views
 {
-	public partial class Limpar : UserControl
+	public partial class uNovo : UserControl
 	{
-		public Limpar()
+		public uNovo()
 		{
 			InitializeComponent();
 		}

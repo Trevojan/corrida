@@ -1,6 +1,6 @@
 ﻿namespace CorridaApp.Views
 {
-	partial class Limpar
+	partial class uLimpar
 	{
 		/// <summary> 
 		/// Variável de designer necessária.

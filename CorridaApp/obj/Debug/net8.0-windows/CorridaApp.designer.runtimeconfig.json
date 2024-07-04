@@ -12,9 +12,8 @@
       }
     ],
     "additionalProbingPaths": [
-      "D:\\Users\\eros_benkert\\.dotnet\\store\\|arch|\\|tfm|",
-      "D:\\Users\\eros_benkert\\.nuget\\packages",
-      "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      "C:\\Users\\eros_benkert\\.dotnet\\store\\|arch|\\|tfm|",
+      "C:\\Users\\eros_benkert\\.nuget\\packages"
     ],
     "configProperties": {
       "System.Runtime.Serialization.EnableUnsafeBinaryFormatterSerialization": true,

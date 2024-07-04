@@ -1,6 +1,6 @@
 ﻿namespace CorridaApp.Views
 {
-	partial class Novo
+	partial class uNovo
 	{
 		/// <summary> 
 		/// Variável de designer necessária.

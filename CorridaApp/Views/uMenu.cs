@@ -10,11 +10,11 @@ using System.Windows.Forms;
 
 namespace CorridaApp.Views
 {
-	public partial class Novo : UserControl
-	{
-		public Novo()
-		{
-			InitializeComponent();
-		}
-	}
+    public partial class uMenu : UserControl
+    {
+        public uMenu()
+        {
+            InitializeComponent();
+        }
+    }
 }

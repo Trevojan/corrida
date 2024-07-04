@@ -16,10 +16,7 @@ namespace CorridaApp
 
         private void bAcao_Click(object sender, EventArgs e)
         {
-            _ = new Principal
-            { Visible = false };
-            var F = new Acao();
-                F .ShowDialog();
+            
         }
     }
 }
