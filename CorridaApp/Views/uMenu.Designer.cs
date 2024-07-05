@@ -28,33 +28,33 @@
         /// </summary>
         private void InitializeComponent()
         {
-            comboBox3 = new ComboBox();
-            comboBox2 = new ComboBox();
+            cbPiloto = new ComboBox();
+            cbEquipe = new ComboBox();
             bLimpar = new Button();
             bImportar = new Button();
             bAcao = new Button();
             bAddInfo = new Button();
-            comboBox1 = new ComboBox();
+            cbCarro = new ComboBox();
             label1 = new Label();
             lCarro = new Label();
             lEquipe = new Label();
             SuspendLayout();
             // 
-            // comboBox3
+            // cbPiloto
             // 
-            comboBox3.FormattingEnabled = true;
-            comboBox3.Location = new Point(156, 186);
-            comboBox3.Name = "comboBox3";
-            comboBox3.Size = new Size(152, 23);
-            comboBox3.TabIndex = 26;
+            cbPiloto.FormattingEnabled = true;
+            cbPiloto.Location = new Point(156, 186);
+            cbPiloto.Name = "cbPiloto";
+            cbPiloto.Size = new Size(152, 23);
+            cbPiloto.TabIndex = 26;
             // 
-            // comboBox2
+            // cbEquipe
             // 
-            comboBox2.FormattingEnabled = true;
-            comboBox2.Location = new Point(156, 98);
-            comboBox2.Name = "comboBox2";
-            comboBox2.Size = new Size(152, 23);
-            comboBox2.TabIndex = 25;
+            cbEquipe.FormattingEnabled = true;
+            cbEquipe.Location = new Point(156, 98);
+            cbEquipe.Name = "cbEquipe";
+            cbEquipe.Size = new Size(152, 23);
+            cbEquipe.TabIndex = 25;
             // 
             // bLimpar
             // 
@@ -96,13 +96,13 @@
             bAddInfo.Text = "Administrar";
             bAddInfo.UseVisualStyleBackColor = false;
             // 
-            // comboBox1
+            // cbCarro
             // 
-            comboBox1.FormattingEnabled = true;
-            comboBox1.Location = new Point(156, 142);
-            comboBox1.Name = "comboBox1";
-            comboBox1.Size = new Size(152, 23);
-            comboBox1.TabIndex = 20;
+            cbCarro.FormattingEnabled = true;
+            cbCarro.Location = new Point(156, 142);
+            cbCarro.Name = "cbCarro";
+            cbCarro.Size = new Size(152, 23);
+            cbCarro.TabIndex = 20;
             // 
             // label1
             // 
@@ -139,13 +139,13 @@
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.Azure;
-            Controls.Add(comboBox3);
-            Controls.Add(comboBox2);
+            Controls.Add(cbPiloto);
+            Controls.Add(cbEquipe);
             Controls.Add(bLimpar);
             Controls.Add(bImportar);
             Controls.Add(bAcao);
             Controls.Add(bAddInfo);
-            Controls.Add(comboBox1);
+            Controls.Add(cbCarro);
             Controls.Add(label1);
             Controls.Add(lCarro);
             Controls.Add(lEquipe);
@@ -157,13 +157,13 @@
 
         #endregion
 
-        private ComboBox comboBox3;
-        private ComboBox comboBox2;
-        private Button bLimpar;
-        private Button bImportar;
-        private Button bAcao;
-        private Button bAddInfo;
-        private ComboBox comboBox1;
+        public ComboBox cbPiloto;
+        public ComboBox cbEquipe;
+        public Button bLimpar;
+        public Button bImportar;
+        public Button bAcao;
+        public Button bAddInfo;
+        public ComboBox cbCarro;
         private Label label1;
         private Label lCarro;
         private Label lEquipe;

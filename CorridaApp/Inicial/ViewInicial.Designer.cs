@@ -72,8 +72,8 @@
 
         #endregion
 
-        private Views.uNovo uNovo1;
-        private Views.uLimpar uLimpar1;
-        private Views.UmENU umenu1;
+        public Views.uNovo uNovo1;
+        public Views.uLimpar uLimpar1;
+        public Views.UmENU umenu1;
     }
 }
