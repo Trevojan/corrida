@@ -1,6 +1,6 @@
 ﻿namespace CorridaApp
 {
-    partial class Inicial
+    partial class ViewInicial
     {
         /// <summary>
         /// Required designer variable.

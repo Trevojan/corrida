@@ -1,6 +1,6 @@
 ﻿namespace CorridaApp.Views
 {
-	partial class Acao
+	partial class ViewAcao
 	{
 		/// <summary>
 		/// Required designer variable.

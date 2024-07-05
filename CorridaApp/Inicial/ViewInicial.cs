@@ -10,9 +10,9 @@ using System.Windows.Forms;
 
 namespace CorridaApp
 {
-    public partial class Inicial : Form
+    public partial class ViewInicial : Form
     {
-        public Inicial()
+        public ViewInicial()
         {
             InitializeComponent();
         }

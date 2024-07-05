@@ -10,9 +10,9 @@ using System.Windows.Forms;
 
 namespace CorridaApp.Views
 {
-	public partial class Acao : Form
+	public partial class ViewAcao : Form
 	{
-		public Acao()
+		public ViewAcao()
 		{
 			InitializeComponent();
 		}
