@@ -1,12 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using System.Windows.Forms;
+﻿using CorridaApp.Inicial;
 
 namespace CorridaApp.Views
 {
@@ -15,6 +7,12 @@ namespace CorridaApp.Views
         public uLimpar()
         {
             InitializeComponent();
+        }
+
+        private void bDelOk_Click(object sender, EventArgs e)
+        {
+            ControllerInicial.
+            this.Visible = false;
         }
     }
 }

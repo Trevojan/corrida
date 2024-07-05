@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CorridaApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+94c65baf4aea770247e5406c4c1710133aac37c8")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+39a2a0ad6bce6f3e37930f7cce32c000b714e42b")]
 [assembly: System.Reflection.AssemblyProductAttribute("CorridaApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CorridaApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

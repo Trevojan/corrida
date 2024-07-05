@@ -358,15 +358,16 @@
             lColocacao.Text = "COLOCAÇÃO";
             lColocacao.TextAlign = ContentAlignment.MiddleCenter;
             // 
-            // Acao
+            // ViewAcao
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.White;
             ClientSize = new Size(726, 325);
             Controls.Add(splitContainer1);
-            Name = "Acao";
+            Name = "ViewAcao";
             Text = "Acao";
+            Load += ViewAcao_Load;
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             splitContainer1.Panel1.ResumeLayout(false);

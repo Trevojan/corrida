@@ -10,11 +10,16 @@ using System.Windows.Forms;
 
 namespace CorridaApp.Views
 {
-	public partial class ViewAcao : Form
-	{
-		public ViewAcao()
-		{
-			InitializeComponent();
-		}
-	}
+    public partial class ViewAcao : Form
+    {
+        public ViewAcao()
+        {
+            InitializeComponent();
+        }
+
+        private void ViewAcao_Load(object sender, EventArgs e)
+        {
+
+        }
+    }
 }

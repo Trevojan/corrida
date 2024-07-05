@@ -36,3 +36,5 @@ D:\Users\eros_benkert\Documents\GitHub\corrida\CorridaApp\obj\Debug\net8.0-windo
 D:\Users\eros_benkert\Documents\GitHub\corrida\CorridaApp\obj\Debug\net8.0-windows\CorridaApp.Views.uMenu.resources
 D:\Users\eros_benkert\Documents\GitHub\corrida\CorridaApp\obj\Debug\net8.0-windows\CorridaApp.Views.uNovo.resources
 D:\Users\eros_benkert\Documents\GitHub\corrida\CorridaApp\obj\Debug\net8.0-windows\CorridaApp.Inicial.resources
+D:\Users\eros_benkert\Documents\GitHub\corrida\CorridaApp\obj\Debug\net8.0-windows\CorridaApp.Views.ViewAcao.resources
+D:\Users\eros_benkert\Documents\GitHub\corrida\CorridaApp\obj\Debug\net8.0-windows\CorridaApp.ViewInicial.resources

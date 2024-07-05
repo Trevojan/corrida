@@ -88,11 +88,6 @@
             return "00:00:00";
         }
 
-        public void Volta()
-        {
-
-        }
-
         public class Carro(string v, double g, double d1i, double d1f, string d1t, double d2i, double d2f, string d2t, int lim)
         {
             public string Voltabase { get; set; } = v;

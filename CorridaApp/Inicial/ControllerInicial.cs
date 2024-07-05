@@ -16,7 +16,9 @@
             string volAcrs2T = "00:00:00.5";
             int limite = 11;
 
-            return new object[] { volTempo, kmL, volAcrs1Ini, volAcrs1Fim, volAcrs1T, volAcrs2Ini, volAcrs2Fim, volAcrs2T, limite };
+            int res = 4;
+
+            return new object[] { volTempo, kmL, volAcrs1Ini, volAcrs1Fim, volAcrs1T, volAcrs2Ini, volAcrs2Fim, volAcrs2T, limite, res };
         }
 
         public object P_super()
@@ -33,7 +35,9 @@
             string volAcrs2T = "00:00:00.8";
             int limite = 19;
 
-            return new object[] { volTempo, kmL, volAcrs1Ini, volAcrs1Fim, volAcrs1T, volAcrs2Ini, volAcrs2Fim, volAcrs2T, limite };
+            int res = 4;
+
+            return new object[] { volTempo, kmL, volAcrs1Ini, volAcrs1Fim, volAcrs1T, volAcrs2Ini, volAcrs2Fim, volAcrs2T, limite, res };
         }
 
         public object P_macio()
@@ -50,7 +54,9 @@
             string volAcrs2T = "00:00:01.0";
             int limite = 27;
 
-            return new object[] { volTempo, kmL, volAcrs1Ini, volAcrs1Fim, volAcrs1T, volAcrs2Ini, volAcrs2Fim, volAcrs2T, limite };
+            int res = 4;
+
+            return new object[] { volTempo, kmL, volAcrs1Ini, volAcrs1Fim, volAcrs1T, volAcrs2Ini, volAcrs2Fim, volAcrs2T, limite, res };
         }
 
         public object P_medio()
@@ -67,7 +73,9 @@
             string volAcrs2T = "00:00:01.2";
             int limite = 34;
 
-            return new object[] { volTempo, kmL, volAcrs1Ini, volAcrs1Fim, volAcrs1T, volAcrs2Ini, volAcrs2Fim, volAcrs2T, limite };
+            int res = 4;
+
+            return new object[] { volTempo, kmL, volAcrs1Ini, volAcrs1Fim, volAcrs1T, volAcrs2Ini, volAcrs2Fim, volAcrs2T, limite, res };
         }
 
         public object P_duro()
@@ -84,7 +92,9 @@
             string volAcrs2T = "00:00:01.5";
             int limite = 42;
 
-            return new object[] { volTempo, kmL, volAcrs1Ini, volAcrs1Fim, volAcrs1T, volAcrs2Ini, volAcrs2Fim, volAcrs2T, limite };
+            int res = 4;
+
+            return new object[] { volTempo, kmL, volAcrs1Ini, volAcrs1Fim, volAcrs1T, volAcrs2Ini, volAcrs2Fim, volAcrs2T, limite, res };
         }
 
         public object P_chuva()
@@ -101,7 +111,9 @@
             string volAcrs2T = "00:00:02.2";
             int limite = 70;
 
-            return new object[] { volTempo, kmL, volAcrs1Ini, volAcrs1Fim, volAcrs1T, volAcrs2Ini, volAcrs2Fim, volAcrs2T, limite };
+            int res = 4;
+
+            return new object[] { volTempo, kmL, volAcrs1Ini, volAcrs1Fim, volAcrs1T, volAcrs2Ini, volAcrs2Fim, volAcrs2T, limite, res };
         }
     }
 }

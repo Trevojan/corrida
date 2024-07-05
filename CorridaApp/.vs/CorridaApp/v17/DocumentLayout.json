@@ -3,16 +3,24 @@
   "WorkspaceRootPath": "D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4D9E7275-EF08-4FC9-8B2C-AA2F5923C027}|CorridaApp.csproj|d:\\users\\eros_benkert\\documents\\github\\corrida\\corridaapp\\acao\\viewacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{4D9E7275-EF08-4FC9-8B2C-AA2F5923C027}|CorridaApp.csproj|solutionrelative:acao\\viewacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{4D9E7275-EF08-4FC9-8B2C-AA2F5923C027}|CorridaApp.csproj|d:\\users\\eros_benkert\\documents\\github\\corrida\\corridaapp\\views\\umenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4D9E7275-EF08-4FC9-8B2C-AA2F5923C027}|CorridaApp.csproj|solutionrelative:views\\umenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D9E7275-EF08-4FC9-8B2C-AA2F5923C027}|CorridaApp.csproj|d:\\users\\eros_benkert\\documents\\github\\corrida\\corridaapp\\equipes\\controllerequipes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D9E7275-EF08-4FC9-8B2C-AA2F5923C027}|CorridaApp.csproj|solutionrelative:equipes\\controllerequipes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D9E7275-EF08-4FC9-8B2C-AA2F5923C027}|CorridaApp.csproj|d:\\users\\eros_benkert\\documents\\github\\corrida\\corridaapp\\inicial\\controllerinicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D9E7275-EF08-4FC9-8B2C-AA2F5923C027}|CorridaApp.csproj|solutionrelative:inicial\\controllerinicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D9E7275-EF08-4FC9-8B2C-AA2F5923C027}|CorridaApp.csproj|d:\\users\\eros_benkert\\documents\\github\\corrida\\corridaapp\\equipes\\modelequipes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D9E7275-EF08-4FC9-8B2C-AA2F5923C027}|CorridaApp.csproj|solutionrelative:equipes\\modelequipes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4D9E7275-EF08-4FC9-8B2C-AA2F5923C027}|CorridaApp.csproj|d:\\users\\eros_benkert\\documents\\github\\corrida\\corridaapp\\acao\\modelacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4D9E7275-EF08-4FC9-8B2C-AA2F5923C027}|CorridaApp.csproj|solutionrelative:acao\\modelacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4D9E7275-EF08-4FC9-8B2C-AA2F5923C027}|CorridaApp.csproj|d:\\users\\eros_benkert\\documents\\github\\corrida\\corridaapp\\acao\\controlleracao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4D9E7275-EF08-4FC9-8B2C-AA2F5923C027}|CorridaApp.csproj|solutionrelative:acao\\controlleracao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,7 +30,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": -1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -31,31 +39,6 @@
             {
               "$type": "Bookmark",
               "Name": "ST:20:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "ViewAcao.cs [Projeto]",
-              "DocumentMoniker": "D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\Acao\\ViewAcao.cs",
-              "RelativeDocumentMoniker": "Acao\\ViewAcao.cs",
-              "ToolTip": "D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\Acao\\ViewAcao.cs [Projeto]",
-              "RelativeToolTip": "Acao\\ViewAcao.cs [Projeto]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-07-05T17:31:35.976Z",
-              "EditorCaption": " [Projeto]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "ControllerAcao.cs",
-              "DocumentMoniker": "D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\Acao\\ControllerAcao.cs",
-              "RelativeDocumentMoniker": "Acao\\ControllerAcao.cs",
-              "ToolTip": "D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\Acao\\ControllerAcao.cs",
-              "RelativeToolTip": "Acao\\ControllerAcao.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAFAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-07-05T17:25:29.604Z",
-              "EditorCaption": ""
             }
           ]
         },
@@ -65,13 +48,64 @@
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "uMenu.cs [Projeto]",
+              "DocumentMoniker": "D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\Views\\uMenu.cs",
+              "RelativeDocumentMoniker": "Views\\uMenu.cs",
+              "ToolTip": "D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\Views\\uMenu.cs [Projeto]",
+              "RelativeToolTip": "Views\\uMenu.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-05T19:16:22.471Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ModelEquipes.cs",
+              "DocumentMoniker": "D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\Equipes\\ModelEquipes.cs",
+              "RelativeDocumentMoniker": "Equipes\\ModelEquipes.cs",
+              "ToolTip": "D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\Equipes\\ModelEquipes.cs",
+              "RelativeToolTip": "Equipes\\ModelEquipes.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-05T19:02:51.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "ControllerEquipes.cs",
+              "DocumentMoniker": "D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\Equipes\\ControllerEquipes.cs",
+              "RelativeDocumentMoniker": "Equipes\\ControllerEquipes.cs",
+              "ToolTip": "D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\Equipes\\ControllerEquipes.cs",
+              "RelativeToolTip": "Equipes\\ControllerEquipes.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-05T19:01:51.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ControllerInicial.cs",
+              "DocumentMoniker": "D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\Inicial\\ControllerInicial.cs",
+              "RelativeDocumentMoniker": "Inicial\\ControllerInicial.cs",
+              "ToolTip": "D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\Inicial\\ControllerInicial.cs",
+              "RelativeToolTip": "Inicial\\ControllerInicial.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-05T18:42:49.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "ModelAcao.cs",
               "DocumentMoniker": "D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\Acao\\ModelAcao.cs",
               "RelativeDocumentMoniker": "Acao\\ModelAcao.cs",
               "ToolTip": "D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\Acao\\ModelAcao.cs",
               "RelativeToolTip": "Acao\\ModelAcao.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAFAAAA",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2024-07-05T17:26:18.611Z",
               "EditorCaption": ""

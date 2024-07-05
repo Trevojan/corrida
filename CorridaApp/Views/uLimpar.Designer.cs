@@ -52,6 +52,7 @@
             bDelOk.TabIndex = 3;
             bDelOk.Text = "SIM";
             bDelOk.UseVisualStyleBackColor = false;
+            bDelOk.Click += bDelOk_Click;
             // 
             // lDel
             // 
