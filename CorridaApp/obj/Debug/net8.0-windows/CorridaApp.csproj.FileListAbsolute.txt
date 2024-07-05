@@ -16,9 +16,6 @@ C:\Users\eros_benkert\source\repos\corrida\CorridaApp\obj\Debug\net8.0-windows\C
 C:\Users\eros_benkert\source\repos\corrida\CorridaApp\obj\Debug\net8.0-windows\CorridaApp.genruntimeconfig.cache
 C:\Users\eros_benkert\source\repos\corrida\CorridaApp\obj\Debug\net8.0-windows\ref\CorridaApp.dll
 D:\Users\eros_benkert\Documents\GitHub\corrida\CorridaApp\obj\Debug\net8.0-windows\CorridaApp.Views.Acao.resources
-D:\Users\eros_benkert\Documents\GitHub\corrida\CorridaApp\obj\Debug\net8.0-windows\CorridaApp.Views.Limpar.resources
-D:\Users\eros_benkert\Documents\GitHub\corrida\CorridaApp\obj\Debug\net8.0-windows\CorridaApp.Views.Novo.resources
-D:\Users\eros_benkert\Documents\GitHub\corrida\CorridaApp\obj\Debug\net8.0-windows\CorridaApp.Principal.resources
 D:\Users\eros_benkert\Documents\GitHub\corrida\CorridaApp\obj\Debug\net8.0-windows\CorridaApp.csproj.GenerateResource.cache
 D:\Users\eros_benkert\Documents\GitHub\corrida\CorridaApp\obj\Debug\net8.0-windows\CorridaApp.GeneratedMSBuildEditorConfig.editorconfig
 D:\Users\eros_benkert\Documents\GitHub\corrida\CorridaApp\obj\Debug\net8.0-windows\CorridaApp.AssemblyInfoInputs.cache
@@ -35,3 +32,7 @@ D:\Users\eros_benkert\Documents\GitHub\corrida\CorridaApp\bin\Debug\net8.0-windo
 D:\Users\eros_benkert\Documents\GitHub\corrida\CorridaApp\bin\Debug\net8.0-windows\CorridaApp.pdb
 D:\Users\eros_benkert\Documents\GitHub\corrida\CorridaApp\obj\Debug\net8.0-windows\CorridaApp.genruntimeconfig.cache
 D:\Users\eros_benkert\Documents\GitHub\corrida\CorridaApp\obj\Debug\net8.0-windows\ref\CorridaApp.dll
+D:\Users\eros_benkert\Documents\GitHub\corrida\CorridaApp\obj\Debug\net8.0-windows\CorridaApp.Views.uLimpar.resources
+D:\Users\eros_benkert\Documents\GitHub\corrida\CorridaApp\obj\Debug\net8.0-windows\CorridaApp.Views.uMenu.resources
+D:\Users\eros_benkert\Documents\GitHub\corrida\CorridaApp\obj\Debug\net8.0-windows\CorridaApp.Views.uNovo.resources
+D:\Users\eros_benkert\Documents\GitHub\corrida\CorridaApp\obj\Debug\net8.0-windows\CorridaApp.Inicial.resources

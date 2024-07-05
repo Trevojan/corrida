@@ -1,6 +1,6 @@
-﻿namespace CorridaApp
+﻿namespace CorridaApp.Inicial
 {
-    internal class Controller
+    internal class ControllerInicial
     {
         public object P_ultra()
         {

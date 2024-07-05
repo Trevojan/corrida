@@ -1,7 +1,10 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
-    <Compile Update="Views\Acao.cs">
+    <Compile Update="Inicial\Inicial.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Acao\Acao.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="Views\uLimpar.cs">
@@ -12,9 +15,6 @@
     </Compile>
     <Compile Update="Views\uNovo.cs">
       <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Update="Views\Principal.cs">
-      <SubType>Form</SubType>
     </Compile>
   </ItemGroup>
 </Project>

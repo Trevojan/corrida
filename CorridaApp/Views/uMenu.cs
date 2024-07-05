@@ -10,9 +10,9 @@ using System.Windows.Forms;
 
 namespace CorridaApp.Views
 {
-    public partial class uMenu : UserControl
+    public partial class UmENU : UserControl
     {
-        public uMenu()
+        public UmENU()
         {
             InitializeComponent();
         }

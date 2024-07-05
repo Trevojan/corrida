@@ -10,11 +10,11 @@ using System.Windows.Forms;
 
 namespace CorridaApp.Views
 {
-	public partial class uLimpar : UserControl
-	{
-		public uLimpar()
-		{
-			InitializeComponent();
-		}
-	}
+    public partial class uLimpar : UserControl
+    {
+        public uLimpar()
+        {
+            InitializeComponent();
+        }
+    }
 }

@@ -1,6 +1,6 @@
 ﻿namespace CorridaApp.Views
 {
-    partial class uMenu
+    partial class UmENU
     {
         /// <summary> 
         /// Variável de designer necessária.
@@ -46,7 +46,7 @@
             comboBox3.Location = new Point(156, 186);
             comboBox3.Name = "comboBox3";
             comboBox3.Size = new Size(152, 23);
-            comboBox3.TabIndex = 16;
+            comboBox3.TabIndex = 26;
             // 
             // comboBox2
             // 
@@ -54,7 +54,7 @@
             comboBox2.Location = new Point(156, 98);
             comboBox2.Name = "comboBox2";
             comboBox2.Size = new Size(152, 23);
-            comboBox2.TabIndex = 15;
+            comboBox2.TabIndex = 25;
             // 
             // bLimpar
             // 
@@ -62,7 +62,7 @@
             bLimpar.Location = new Point(109, 36);
             bLimpar.Name = "bLimpar";
             bLimpar.Size = new Size(34, 34);
-            bLimpar.TabIndex = 11;
+            bLimpar.TabIndex = 21;
             bLimpar.Text = "X";
             bLimpar.UseVisualStyleBackColor = false;
             // 
@@ -72,7 +72,7 @@
             bImportar.Location = new Point(320, 36);
             bImportar.Name = "bImportar";
             bImportar.Size = new Size(34, 34);
-            bImportar.TabIndex = 12;
+            bImportar.TabIndex = 22;
             bImportar.Text = ">";
             bImportar.UseVisualStyleBackColor = false;
             // 
@@ -82,7 +82,7 @@
             bAcao.Location = new Point(156, 225);
             bAcao.Name = "bAcao";
             bAcao.Size = new Size(152, 34);
-            bAcao.TabIndex = 13;
+            bAcao.TabIndex = 23;
             bAcao.Text = "Vruum!";
             bAcao.UseVisualStyleBackColor = false;
             // 
@@ -92,7 +92,7 @@
             bAddInfo.Location = new Point(156, 36);
             bAddInfo.Name = "bAddInfo";
             bAddInfo.Size = new Size(152, 34);
-            bAddInfo.TabIndex = 14;
+            bAddInfo.TabIndex = 24;
             bAddInfo.Text = "Administrar";
             bAddInfo.UseVisualStyleBackColor = false;
             // 
@@ -102,7 +102,7 @@
             comboBox1.Location = new Point(156, 142);
             comboBox1.Name = "comboBox1";
             comboBox1.Size = new Size(152, 23);
-            comboBox1.TabIndex = 10;
+            comboBox1.TabIndex = 20;
             // 
             // label1
             // 
@@ -110,7 +110,7 @@
             label1.Location = new Point(213, 168);
             label1.Name = "label1";
             label1.Size = new Size(45, 15);
-            label1.TabIndex = 8;
+            label1.TabIndex = 18;
             label1.Text = "PILOTO";
             label1.TextAlign = ContentAlignment.MiddleCenter;
             // 
@@ -120,7 +120,7 @@
             lCarro.Location = new Point(212, 124);
             lCarro.Name = "lCarro";
             lCarro.Size = new Size(46, 15);
-            lCarro.TabIndex = 9;
+            lCarro.TabIndex = 19;
             lCarro.Text = "CARRO";
             lCarro.TextAlign = ContentAlignment.MiddleCenter;
             // 
@@ -130,14 +130,15 @@
             lEquipe.Location = new Point(212, 80);
             lEquipe.Name = "lEquipe";
             lEquipe.Size = new Size(46, 15);
-            lEquipe.TabIndex = 7;
+            lEquipe.TabIndex = 17;
             lEquipe.Text = "EQUIPE";
             lEquipe.TextAlign = ContentAlignment.MiddleCenter;
             // 
-            // uMenu
+            // UmENU
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.Azure;
             Controls.Add(comboBox3);
             Controls.Add(comboBox2);
             Controls.Add(bLimpar);
@@ -148,7 +149,7 @@
             Controls.Add(label1);
             Controls.Add(lCarro);
             Controls.Add(lEquipe);
-            Name = "uMenu";
+            Name = "UmENU";
             Size = new Size(462, 294);
             ResumeLayout(false);
             PerformLayout();
