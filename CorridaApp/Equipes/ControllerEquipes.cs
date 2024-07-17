@@ -2,27 +2,29 @@
 {
     internal class ControllerEquipes
     {
-
-
-        public void Equipe()
+        public object Equipe(ViewInicial v)
         {
-            var i = new ViewInicial().umenu1.cbEquipe.Items;
-            string[] Nome = [];
+            var i = v.umenu1.cbEquipe.Items;
+            string[] e = [];
             foreach (var item in i)
-            { Nome.Append(item); }
+            { e.Append(item); }
+            return e;
         }
-
-        public void Piloto()
+        public object Piloto(ViewInicial v)
         {
-            var i = new ViewInicial().umenu1.cbPiloto.Items;
-            string[] Nome = [];
+            var i = v.umenu1.cbPiloto.Items;
+            string[] c = [];
             foreach (var item in i)
-            { Nome.Append(item); }
+            { c.Append(item); }
+            return c;
         }
-
-        public void Carro()
+        public object Carro(ViewInicial v)
         {
-            string[] Nome = [];
+            var i = v.umenu1.cbCarro.Items;
+            string[] c = [];
+            foreach (var item in i)
+            { c.Append(item); }
+            return c;
         }
     }
 }

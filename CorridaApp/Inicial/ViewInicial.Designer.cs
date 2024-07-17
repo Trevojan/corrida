@@ -57,16 +57,17 @@
             umenu1.Size = new Size(462, 294);
             umenu1.TabIndex = 2;
             // 
-            // Inicial
+            // ViewInicial
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(461, 294);
+            Controls.Add(uNovo1);
             Controls.Add(umenu1);
             Controls.Add(uLimpar1);
-            Controls.Add(uNovo1);
-            Name = "Inicial";
+            Name = "ViewInicial";
             Text = "Inicial";
+            Load += ViewInicial_Load;
             ResumeLayout(false);
         }
 

@@ -3,12 +3,16 @@
   "WorkspaceRootPath": "D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4D9E7275-EF08-4FC9-8B2C-AA2F5923C027}|CorridaApp.csproj|D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\equipes\\controllerequipes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4D9E7275-EF08-4FC9-8B2C-AA2F5923C027}|CorridaApp.csproj|solutionrelative:equipes\\controllerequipes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4D9E7275-EF08-4FC9-8B2C-AA2F5923C027}|CorridaApp.csproj|d:\\users\\eros_benkert\\documents\\github\\corrida\\corridaapp\\views\\unovo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D9E7275-EF08-4FC9-8B2C-AA2F5923C027}|CorridaApp.csproj|solutionrelative:views\\unovo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4D9E7275-EF08-4FC9-8B2C-AA2F5923C027}|CorridaApp.csproj|D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\acao\\modelacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4D9E7275-EF08-4FC9-8B2C-AA2F5923C027}|CorridaApp.csproj|solutionrelative:acao\\modelacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4D9E7275-EF08-4FC9-8B2C-AA2F5923C027}|CorridaApp.csproj|d:\\users\\eros_benkert\\documents\\github\\corrida\\corridaapp\\views\\unovo.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D9E7275-EF08-4FC9-8B2C-AA2F5923C027}|CorridaApp.csproj|solutionrelative:views\\unovo.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D9E7275-EF08-4FC9-8B2C-AA2F5923C027}|CorridaApp.csproj|d:\\users\\eros_benkert\\documents\\github\\corrida\\corridaapp\\views\\unovo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4D9E7275-EF08-4FC9-8B2C-AA2F5923C027}|CorridaApp.csproj|solutionrelative:views\\unovo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,7 +22,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -27,37 +31,44 @@
             {
               "$type": "Bookmark",
               "Name": "ST:20:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
-            }
-          ]
-        },
-        {
-          "DockedWidth": 200,
-          "SelectedChildIndex": 0,
-          "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "ControllerEquipes.cs",
-              "DocumentMoniker": "D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\Equipes\\ControllerEquipes.cs",
-              "RelativeDocumentMoniker": "Equipes\\ControllerEquipes.cs",
-              "ToolTip": "D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\Equipes\\ControllerEquipes.cs",
-              "RelativeToolTip": "Equipes\\ControllerEquipes.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-07-05T19:01:51.724Z",
-              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "ModelAcao.cs",
-              "DocumentMoniker": "D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\Acao\\ModelAcao.cs",
-              "RelativeDocumentMoniker": "Acao\\ModelAcao.cs",
-              "ToolTip": "D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\Acao\\ModelAcao.cs",
-              "RelativeToolTip": "Acao\\ModelAcao.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Title": "uNovo.Designer.cs",
+              "DocumentMoniker": "D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\Views\\uNovo.Designer.cs",
+              "RelativeDocumentMoniker": "Views\\uNovo.Designer.cs",
+              "ToolTip": "D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\Views\\uNovo.Designer.cs",
+              "RelativeToolTip": "Views\\uNovo.Designer.cs",
+              "ViewState": "AQIAAGQAAAAAAAAAAAAewHkAAAAyAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-07-05T17:26:18.611Z"
+              "WhenOpened": "2024-07-17T20:18:36.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "uNovo.cs",
+              "DocumentMoniker": "D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\Views\\uNovo.cs",
+              "RelativeDocumentMoniker": "Views\\uNovo.cs",
+              "ToolTip": "D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\Views\\uNovo.cs",
+              "RelativeToolTip": "Views\\uNovo.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAApwAsAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-17T20:14:52.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "uNovo.cs [Projeto]",
+              "DocumentMoniker": "D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\Views\\uNovo.cs",
+              "RelativeDocumentMoniker": "Views\\uNovo.cs",
+              "ToolTip": "D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\Views\\uNovo.cs [Projeto]",
+              "RelativeToolTip": "Views\\uNovo.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-17T20:14:46.527Z",
+              "EditorCaption": " [Projeto]"
             }
           ]
         }

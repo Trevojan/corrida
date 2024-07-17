@@ -16,5 +16,7 @@ namespace CorridaApp.Views
         {
             InitializeComponent();
         }
+
+
     }
 }

@@ -1,4 +1,5 @@
-﻿using System;
+﻿using CorridaApp.Equipes;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -15,6 +16,15 @@ namespace CorridaApp
         public ViewInicial()
         {
             InitializeComponent();
+        }
+
+        private void ViewInicial_Load(object sender, EventArgs e)
+        {
+
+            ControllerEquipes ctrl = new();
+            ctrl.Equipe(this);
+            ctrl.Piloto(this);
+            ctrl.Carro(this);
         }
     }
 }

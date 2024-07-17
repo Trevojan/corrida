@@ -1,4 +1,4 @@
-﻿using CorridaApp.Inicial;
+﻿using CorridaApp.Admin;
 
 namespace CorridaApp.Views
 {
@@ -9,9 +9,10 @@ namespace CorridaApp.Views
             InitializeComponent();
         }
 
-        private void bDelOk_Click(object sender, EventArgs e)
+        private void bDelOk_Click(object sender, EventArgs e, ViewInicial v)
         {
-            ControllerInicial.
+            ControllerAdmin ctrl = new();
+            ctrl.Limpar(v);
             this.Visible = false;
         }
     }

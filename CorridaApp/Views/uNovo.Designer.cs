@@ -1,4 +1,5 @@
-﻿namespace CorridaApp.Views
+﻿
+namespace CorridaApp.Views
 {
     partial class uNovo
     {
@@ -96,6 +97,7 @@
             bDelEquipe.TabIndex = 9;
             bDelEquipe.Text = "Excluir";
             bDelEquipe.UseVisualStyleBackColor = false;
+            bDelEquipe.Click += bDelEquipe_Click;
             // 
             // bAddEquipe
             // 
@@ -106,6 +108,7 @@
             bAddEquipe.TabIndex = 6;
             bAddEquipe.Text = "Adicionar";
             bAddEquipe.UseVisualStyleBackColor = false;
+            bAddEquipe.Click += bAddEquipe_Click;
             // 
             // bEditEquipe
             // 
@@ -116,6 +119,7 @@
             bEditEquipe.TabIndex = 8;
             bEditEquipe.Text = "Alterar";
             bEditEquipe.UseVisualStyleBackColor = false;
+            bEditEquipe.Click += bEditEquipe_Click;
             // 
             // listEquipes
             // 
@@ -277,6 +281,11 @@
             ResumeLayout(false);
         }
 
+        private void bDelEquipe_Click(object sender, EventArgs e)
+        {
+            throw new NotImplementedException();
+        }
+
         #endregion
 
         private TabControl tabPrincipal;
@@ -285,19 +294,19 @@
         private Button bDelEquipe;
         private Button bAddEquipe;
         private Button bEditEquipe;
-        private ListBox listEquipes;
+        public ListBox listEquipes;
         private TabPage tabpCarros;
         private TextBox txtCarro;
         private Button bDelCarro;
         private Button bAddCarro;
         private Button bEditCarro;
-        private ListBox listCarros;
+        public ListBox listCarros;
         private TabPage tabpPilotos;
         private TextBox txtPiloto;
         private Button bDelPiloto;
         private Button bAddPiloto;
         private Button bEditPiloto;
-        private ListBox listPilotos;
+        public ListBox listPilotos;
         private Button bImportar;
     }
 }

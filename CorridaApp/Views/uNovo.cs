@@ -16,5 +16,20 @@ namespace CorridaApp.Views
         {
             InitializeComponent();
         }
+
+        private void bAddEquipe_Click(object sender, EventArgs e, ViewInicial v)
+        {
+            Controller
+        }
+
+        private void bEditEquipe_Click(object sender, EventArgs e, ViewInicial v)
+        {
+
+        }
+
+        private void bDelEquipe_Click(object sender, EventArgs e, ViewInicial v)
+        {
+
+        }
     }
 }
