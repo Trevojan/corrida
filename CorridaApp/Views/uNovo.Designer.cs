@@ -97,7 +97,6 @@ namespace CorridaApp.Views
             bDelEquipe.TabIndex = 9;
             bDelEquipe.Text = "Excluir";
             bDelEquipe.UseVisualStyleBackColor = false;
-            bDelEquipe.Click += bDelEquipe_Click;
             // 
             // bAddEquipe
             // 
@@ -108,7 +107,6 @@ namespace CorridaApp.Views
             bAddEquipe.TabIndex = 6;
             bAddEquipe.Text = "Adicionar";
             bAddEquipe.UseVisualStyleBackColor = false;
-            bAddEquipe.Click += bAddEquipe_Click;
             // 
             // bEditEquipe
             // 
@@ -119,7 +117,6 @@ namespace CorridaApp.Views
             bEditEquipe.TabIndex = 8;
             bEditEquipe.Text = "Alterar";
             bEditEquipe.UseVisualStyleBackColor = false;
-            bEditEquipe.Click += bEditEquipe_Click;
             // 
             // listEquipes
             // 
@@ -281,6 +278,16 @@ namespace CorridaApp.Views
             ResumeLayout(false);
         }
 
+        private void bEditEquipe_Click(object sender, EventArgs e)
+        {
+            throw new NotImplementedException();
+        }
+
+        private void bAddEquipe_Click(object sender, EventArgs e)
+        {
+            throw new NotImplementedException();
+        }
+
         private void bDelEquipe_Click(object sender, EventArgs e)
         {
             throw new NotImplementedException();
@@ -290,23 +297,23 @@ namespace CorridaApp.Views
 
         private TabControl tabPrincipal;
         private TabPage tabpEquipes;
-        private TextBox txtEquipe;
-        private Button bDelEquipe;
-        private Button bAddEquipe;
-        private Button bEditEquipe;
         public ListBox listEquipes;
         private TabPage tabpCarros;
-        private TextBox txtCarro;
-        private Button bDelCarro;
-        private Button bAddCarro;
-        private Button bEditCarro;
         public ListBox listCarros;
         private TabPage tabpPilotos;
-        private TextBox txtPiloto;
-        private Button bDelPiloto;
-        private Button bAddPiloto;
-        private Button bEditPiloto;
         public ListBox listPilotos;
         private Button bImportar;
+        public TextBox txtEquipe;
+        public TextBox txtCarro;
+        public TextBox txtPiloto;
+        public Button bDelEquipe;
+        public Button bEditEquipe;
+        public Button bDelCarro;
+        public Button bAddCarro;
+        public Button bEditCarro;
+        public Button bDelPiloto;
+        public Button bAddPiloto;
+        public Button bEditPiloto;
+        public Button bAddEquipe;
     }
 }

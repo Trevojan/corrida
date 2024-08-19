@@ -1,30 +1,41 @@
-﻿namespace CorridaApp.Equipes
+﻿
+namespace CorridaApp.Equipes
 {
     internal class ControllerEquipes
     {
-        public object Equipe(ViewInicial v)
+        public object NewEquipe(ViewInicial v)
         {
-            var i = v.umenu1.cbEquipe.Items;
+            var i = v.uMenu.cbEquipe.Items;
             string[] e = [];
             foreach (var item in i)
             { e.Append(item); }
             return e;
         }
-        public object Piloto(ViewInicial v)
+        public object NewPiloto(ViewInicial v)
         {
-            var i = v.umenu1.cbPiloto.Items;
+            var i = v.uMenu.cbPiloto.Items;
             string[] c = [];
             foreach (var item in i)
             { c.Append(item); }
             return c;
         }
-        public object Carro(ViewInicial v)
+        public object NewCarro(ViewInicial v)
         {
-            var i = v.umenu1.cbCarro.Items;
+            var i = v.uMenu.cbCarro.Items;
             string[] c = [];
             foreach (var item in i)
             { c.Append(item); }
             return c;
+        }
+
+        internal void EditEquipe(ViewInicial viewInicial,string s)
+        {
+            
+        }
+
+        internal void DelEquipe(ViewInicial viewInicial)
+        {
+            
         }
     }
 }

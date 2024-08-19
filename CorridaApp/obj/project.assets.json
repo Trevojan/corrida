@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\CorridaApp.csproj",
+      "projectUniqueName": "D:\\Users\\eros_benkert\\Source\\Repos\\Trevojan\\corrida\\CorridaApp\\CorridaApp.csproj",
       "projectName": "CorridaApp",
-      "projectPath": "D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\CorridaApp.csproj",
+      "projectPath": "D:\\Users\\eros_benkert\\Source\\Repos\\Trevojan\\corrida\\CorridaApp\\CorridaApp.csproj",
       "packagesPath": "D:\\Users\\eros_benkert\\.nuget\\packages\\",
-      "outputPath": "D:\\Users\\eros_benkert\\Documents\\GitHub\\corrida\\CorridaApp\\obj\\",
+      "outputPath": "D:\\Users\\eros_benkert\\Source\\Repos\\Trevojan\\corrida\\CorridaApp\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

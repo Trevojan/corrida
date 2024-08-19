@@ -22,9 +22,28 @@ namespace CorridaApp
         {
 
             ControllerEquipes ctrl = new();
-            ctrl.Equipe(this);
-            ctrl.Piloto(this);
-            ctrl.Carro(this);
+            ctrl.NewEquipe(this);
+            ctrl.NewPiloto(this);
+            ctrl.NewCarro(this);
+        }
+
+        public void bAddEquipe_Click(object sender, EventArgs e, ViewInicial v)
+        {
+            Admin.ControllerAdmin adm = new();
+            adm.ForwardAddEquipe(this);
+            ControllerEquipes ctrl = new();
+            ctrl.NewEquipe(this);
+        }
+
+        public void bEditEquipe_Click(object sender, EventArgs e, ViewInicial v)
+        {
+            var x = v.uNovo.listEquipes.SelectedItem;
+        }
+
+        public void bDelEquipe_Click(object sender, EventArgs e, ViewInicial v)
+        {
+            ControllerEquipes ctrl = new();
+            ctrl.DelEquipe(this);
         }
     }
 }

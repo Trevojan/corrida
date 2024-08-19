@@ -1,4 +1,5 @@
-﻿namespace CorridaApp.Views
+﻿
+namespace CorridaApp.Views
 {
     partial class uLimpar
     {
@@ -74,6 +75,11 @@
             Name = "uLimpar";
             Size = new Size(462, 294);
             ResumeLayout(false);
+        }
+
+        private void bDelOk_Click(object sender, EventArgs e)
+        {
+            throw new NotImplementedException();
         }
 
         #endregion

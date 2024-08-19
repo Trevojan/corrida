@@ -7,6 +7,9 @@
     <Compile Update="Acao\ViewAcao.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="Views\uDel.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
     <Compile Update="Views\uLimpar.cs">
       <SubType>UserControl</SubType>
     </Compile>

@@ -28,43 +28,43 @@
         /// </summary>
         private void InitializeComponent()
         {
-            uNovo1 = new Views.uNovo();
-            uLimpar1 = new Views.uLimpar();
-            umenu1 = new Views.UmENU();
+            uNovo = new Views.uNovo();
+            uLimpar = new Views.uLimpar();
+            uMenu = new Views.UmENU();
             SuspendLayout();
             // 
-            // uNovo1
+            // uNovo
             // 
-            uNovo1.BackColor = Color.LightSkyBlue;
-            uNovo1.Location = new Point(-1, 0);
-            uNovo1.Name = "uNovo1";
-            uNovo1.Size = new Size(462, 294);
-            uNovo1.TabIndex = 0;
+            uNovo.BackColor = Color.LightSkyBlue;
+            uNovo.Location = new Point(-1, 0);
+            uNovo.Name = "uNovo";
+            uNovo.Size = new Size(462, 294);
+            uNovo.TabIndex = 0;
             // 
-            // uLimpar1
+            // uLimpar
             // 
-            uLimpar1.BackColor = Color.Azure;
-            uLimpar1.Location = new Point(-1, 0);
-            uLimpar1.Name = "uLimpar1";
-            uLimpar1.Size = new Size(462, 294);
-            uLimpar1.TabIndex = 1;
+            uLimpar.BackColor = Color.Azure;
+            uLimpar.Location = new Point(-1, 0);
+            uLimpar.Name = "uLimpar";
+            uLimpar.Size = new Size(462, 294);
+            uLimpar.TabIndex = 1;
             // 
-            // umenu1
+            // uMenu
             // 
-            umenu1.BackColor = Color.Azure;
-            umenu1.Location = new Point(-1, 0);
-            umenu1.Name = "umenu1";
-            umenu1.Size = new Size(462, 294);
-            umenu1.TabIndex = 2;
+            uMenu.BackColor = Color.Azure;
+            uMenu.Location = new Point(-1, 0);
+            uMenu.Name = "uMenu";
+            uMenu.Size = new Size(462, 294);
+            uMenu.TabIndex = 2;
             // 
             // ViewInicial
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(461, 294);
-            Controls.Add(uNovo1);
-            Controls.Add(umenu1);
-            Controls.Add(uLimpar1);
+            Controls.Add(uNovo);
+            Controls.Add(uMenu);
+            Controls.Add(uLimpar);
             Name = "ViewInicial";
             Text = "Inicial";
             Load += ViewInicial_Load;
@@ -73,8 +73,8 @@
 
         #endregion
 
-        public Views.uNovo uNovo1;
-        public Views.uLimpar uLimpar1;
-        public Views.UmENU umenu1;
+        public Views.uNovo uNovo;
+        public Views.uLimpar uLimpar;
+        public Views.UmENU uMenu;
     }
 }
