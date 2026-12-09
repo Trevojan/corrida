@@ -1,0 +1,6 @@
+# Build output and IDE state (Visual Studio / .NET)
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
