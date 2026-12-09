@@ -16,7 +16,7 @@
 | version | — |
 | regency | 3.3 |
 | ledger | 0 ongoing / 0 draft / 0 review / 0 blocked / 0 backlog (updated —) |
-| last checkpoint | — |
+| last checkpoint | 2026-12-09T17:36:49+00:00 SessionEnd other |
 | STALE | 0 |
 | latest Order | — |
 <!-- /shortcuts:state -->
