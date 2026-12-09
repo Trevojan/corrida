@@ -4,3 +4,9 @@
 .vs/
 *.user
 *.suo
+
+# Local editor state
+.obsidian/
+
+# Claude Code per-machine state
+.claude/settings.local.json
