@@ -1,3 +1,4 @@
+using System.Collections.ObjectModel;
 using Corrida.Core.Domain;
 
 namespace Corrida.Core.Rules;
@@ -197,7 +198,7 @@ public sealed record RulesTable
             throw new ArgumentNullException(name);
         }
 
-        return new Dictionary<TKey, TValue>(source);
+        return new ReadOnlyDictionary<TKey, TValue>(new Dictionary<TKey, TValue>(source));
     }
 
     private static IReadOnlyList<int> Snapshot(IReadOnlyList<int> source, string name)
@@ -207,7 +208,7 @@ public sealed record RulesTable
             throw new ArgumentNullException(name);
         }
 
-        return new List<int>(source);
+        return Array.AsReadOnly(source.ToArray());
     }
 
 }
