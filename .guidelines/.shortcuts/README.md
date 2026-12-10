@@ -16,7 +16,7 @@
 | version | — |
 | regency | 3.3 |
 | ledger | 0 ongoing / 0 draft / 0 review / 0 blocked / 0 backlog (updated —) |
-| last checkpoint | 2026-12-10T10:06:34+00:00 Bash git checkout -B cloud origin/cloud 2>&1 \| tail -1; git merge-base --is-ancestor origin/main cloud && echo CONTAINS_MAIN; git log --oneline -15 cloud; ls -a; ls |
+| last checkpoint | 2026-12-10T10:07:30+00:00 SessionEnd other |
 | STALE | 0 |
 | latest Order | — |
 <!-- /shortcuts:state -->
