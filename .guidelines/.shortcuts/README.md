@@ -16,7 +16,7 @@
 | version | — |
 | regency | 3.3 |
 | ledger | 0 ongoing / 0 draft / 0 review / 0 blocked / 0 backlog (updated —) |
-| last checkpoint | 2026-12-09T17:36:49+00:00 SessionEnd other |
+| last checkpoint | 2026-12-10T10:06:34+00:00 Bash git checkout -B cloud origin/cloud 2>&1 \| tail -1; git merge-base --is-ancestor origin/main cloud && echo CONTAINS_MAIN; git log --oneline -15 cloud; ls -a; ls |
 | STALE | 0 |
 | latest Order | — |
 <!-- /shortcuts:state -->
@@ -58,7 +58,7 @@ document leaves the reading path without leaving the repository.
 > Five lines, no more. If it does not fit in five, the rest is a document, not a shortcut, and it goes to
 > the axis it belongs to.
 
-1. `CorridaApp/CorridaApp.csproj` (old-style, `TargetFrameworkVersion` v4.8.1) is the only project: `Program.cs` → `Principal` form → user controls in `UserControls/`; ⟨no game core exists yet⟩
+1. `CorridaApp/CorridaApp.csproj` (old-style, `TargetFrameworkVersion` v4.8.1) is the only project: `CorridaApp/Program.cs` → `Principal` form → user controls in `CorridaApp/UserControls/`; ⟨no game core exists yet⟩
 2. ⟨what the source of truth is, and which are its projections⟩
 3. ⟨what **cannot** be the source of truth, and why⟩
 4. ⟨how the project treats the incomplete case — an error, or a question?⟩
