@@ -21,7 +21,7 @@ public static class BoxService
         ArgumentNullException.ThrowIfNull(car);
         ArgumentNullException.ThrowIfNull(order);
 
-        if (order.RefuelLiters < 0)
+        if (!(order.RefuelLiters >= 0))
         {
             return BoxOrderProblem.NegativeRefuel;
         }
