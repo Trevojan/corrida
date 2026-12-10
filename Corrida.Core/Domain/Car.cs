@@ -131,4 +131,9 @@ public sealed record CarResources
     public CarResources TakeWheelSet(WheelType type) => new(FuelLiters, Stock.Take(type));
 }
 
-public sealed record Car(WheelSet Mounted, CarResources Resources, Effort Effort);
+public sealed record Car(WheelSet Mounted, CarResources Resources, Effort Effort)
+{
+    public WheelSet Mounted { get; init; } = Mounted ?? throw new ArgumentNullException(nameof(Mounted));
+
+    public CarResources Resources { get; init; } = Resources ?? throw new ArgumentNullException(nameof(Resources));
+}
