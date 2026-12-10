@@ -21,7 +21,7 @@
 | draft | M01.S01.T03 car resources, wheel stock, effort (UNVERIFIED) |
 | draft | M01.S01.T04 team identity, ids, colours (UNVERIFIED) |
 | draft | M01.S02.T01 rules table with gameplay defaults (UNVERIFIED) |
-| last checkpoint | 2026-12-10T15:37:14+00:00 SubagentStop |
+| last checkpoint | 2026-12-10T16:51:51+00:00 SessionEnd other |
 | STALE | 0 |
 | latest Order | — |
 <!-- /shortcuts:state -->
