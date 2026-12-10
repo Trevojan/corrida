@@ -1,0 +1,28 @@
+{
+  "packet": 1,
+  "mode": "just-in-time",
+  "run": "jit-2026-12-10-1",
+  "wave": 2,
+  "range": {
+    "from": "M01.S01.T01",
+    "to": "M02.S03.T01"
+  },
+  "units": [
+    {
+      "unit": "M01.S01.T02",
+      "file": "Corrida.Core/Domain/WheelSet.cs",
+      "commit": "7154f26",
+      "models": {
+        "dv": "haiku",
+        "qa": "opus"
+      },
+      "ledger": "draft"
+    }
+  ],
+  "gate": {
+    "builds": true,
+    "runs": true,
+    "contract": true
+  },
+  "fix_notes": []
+}
