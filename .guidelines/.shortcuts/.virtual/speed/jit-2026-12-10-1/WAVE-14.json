@@ -1,0 +1,29 @@
+{
+  "packet": 1,
+  "mode": "just-in-time",
+  "run": "jit-2026-12-10-1",
+  "wave": 14,
+  "range": {
+    "from": "M01.S01.T01",
+    "to": "M02.S03.T01"
+  },
+  "units": [
+    {
+      "unit": "M02.S02.T01",
+      "file": "Corrida.Core/Events/EventQueueJson.cs",
+      "commit": "d1279e2",
+      "models": {
+        "dv": "haiku",
+        "qa": "opus"
+      },
+      "ledger": "draft"
+    }
+  ],
+  "gate": {
+    "builds": true,
+    "runs": true,
+    "contract": true
+  },
+  "fix_notes": [],
+  "applied_fix_notes": []
+}
