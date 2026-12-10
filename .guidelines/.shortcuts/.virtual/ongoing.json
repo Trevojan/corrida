@@ -206,6 +206,40 @@
       "assumed": [
         "see CONTRACT.md 'Assumed' — every line awaits the Regent"
       ]
+    },
+    {
+      "id": "M01.S04.T01",
+      "title": "bot box strategy",
+      "state": "draft",
+      "who": "DV",
+      "since": "2026-12-10",
+      "where": [
+        "branch:plumbing",
+        "Corrida.Core/Bots/BotStrategy.cs",
+        "pass:jit-2026-12-10-1"
+      ],
+      "next": "/regency:team M01.S04.T01 — verifying pass (tests, fresh QA, mutation)",
+      "source": ".guidelines/.shortcuts/.virtual/speed/jit-2026-12-10-1/CONTRACT.md",
+      "assumed": [
+        "see CONTRACT.md 'Assumed' — every line awaits the Regent"
+      ]
+    },
+    {
+      "id": "M02.S01.T01",
+      "title": "event model, lap cells and effects",
+      "state": "draft",
+      "who": "DV",
+      "since": "2026-12-10",
+      "where": [
+        "branch:plumbing",
+        "Corrida.Core/Events/RaceEvent.cs",
+        "pass:jit-2026-12-10-1"
+      ],
+      "next": "/regency:team M02.S01.T01 — verifying pass (tests, fresh QA, mutation)",
+      "source": ".guidelines/.shortcuts/.virtual/speed/jit-2026-12-10-1/CONTRACT.md",
+      "assumed": [
+        "see CONTRACT.md 'Assumed' — every line awaits the Regent"
+      ]
     }
   ]
 }
