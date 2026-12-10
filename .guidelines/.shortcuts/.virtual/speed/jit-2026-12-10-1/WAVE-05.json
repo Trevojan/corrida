@@ -1,0 +1,31 @@
+{
+  "packet": 1,
+  "mode": "just-in-time",
+  "run": "jit-2026-12-10-1",
+  "wave": 5,
+  "range": {
+    "from": "M01.S01.T01",
+    "to": "M02.S03.T01"
+  },
+  "units": [
+    {
+      "unit": "M01.S02.T01",
+      "file": "Corrida.Core/Rules/RulesTable.cs",
+      "commit": "0725c72",
+      "models": {
+        "dv": "haiku",
+        "qa": "opus"
+      },
+      "ledger": "draft"
+    }
+  ],
+  "gate": {
+    "builds": true,
+    "runs": true,
+    "contract": false
+  },
+  "fix_notes": [
+    "FX-5-1"
+  ],
+  "applied_fix_notes": []
+}
