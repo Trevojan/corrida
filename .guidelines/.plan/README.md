@@ -21,7 +21,12 @@ The material already exists: ⟨what is ready and usable⟩. Missing: ⟨what is
 
 | | |
 |---|---|
-| ⟨id⟩ | ⟨the question, and what it blocks⟩ |
+| Q1 | **Target framework.** README says .NET 8; `CorridaApp/CorridaApp.csproj` is old-style .NET Framework 4.8.1. Blocks any build or test setup. |
+| Q2 | **Game core outside WinForms.** A class library + test project would let rules be tested without the UI. A structural change: blocks all tested game logic. |
+| Q3 | **Numbers for the rules** (see [`.decisions/`](../.decisions/) 2026-12-10): how much each wheel type gains or loses per weather, how effort turns into wear, fuel per lap, race length, how position is computed from time. Blocks the lap simulation. |
+| Q4 | **Multiplayer transport** for host/join (LAN? which protocol?). Blocks the host and join modes; single player does not wait on it. |
+| Q5 | **The existing CRUD screens** (drivers, teams, cars): kept as the customisation screens, or replaced? Blocks UI work, not the core. |
+| Q6 | **Network access for builds**: `builds.dotnet.microsoft.com` is blocked in the cloud environment, so cloud runs cannot build or test C#. |
 
 ## Put off by decision, not by oversight
 

@@ -21,11 +21,31 @@ One section per date, the newest on top. The reason, when it exists in the Regen
 
 ---
 
-## ⟨YYYY-MM-DD⟩
+## 2026-12-10
+
+Decided by the Regent in the cloud session of 2026-12-10. Each line quotes the Regent's own words.
 
 | decision | reason |
 |---|---|
-| **⟨…⟩** | ⟨…⟩ |
+| **The game ships in Brazilian Portuguese first** | "the game must be in Brazilian Portuguese at first" |
+| **Purpose: open and accessible, keeping the task's cathartic difficulty** | born from a resource-management class; "i aim to let this game open and accessible while endorsing the cathartic difficulty of this task. i hope players of all ages see fun in it" |
+| **The game is turn-based: a "next round" button advances the state** | "the game is almost static, and the player may have to click on a next round button to advance the state" |
+| **The player is the leader of the box team, not the pilot** | "they actually play as the leader of the box team and must prepare the resources to attend the pilot necessities before something important of the car crashes" |
+| **Wheels are the central resource: type × weather, A > B > C** | "a rain wheel will perform poorly when there's no rain, and this applies to each wheel type"; "type A: faster than B, type B, faster than C, type C is common -> A (rain/snow) > B (rain) > C (generic)" |
+| **Effort wears wheels; dropping a set early can beat running it to scraps** | "the effort out in the race will affect the wheel resistance, and sometimes it will be better to let it away and switch anew instead of using a wheel set to scraps" |
+| **Wheels can have a speed range or distance window where they work well** | "some wheels may perform better in high-speed and others may only work good when there's a specific speed range or distance traveled" |
+| **What the player manages: wheels, fuel, time, laps done, position and effort** | "the difficulty is to manage the whole thing" |
+| **Goal: the best final position, and if possible the most resources saved** | "so the race ends with highest position and if possible, most resources saved" |
+| **Item types not yet listed are open content, not missing design** | "if there is no types of each item listed, it is because the idea is strong, but the content it's yet to be declared" |
+| **Scope of the final release: three modes — single player, host a game, join game** | multiplayer "is useful so the professor may watch over everybody and help when necessary" |
+| **Empty multiplayer seats are filled with bots** | "if there's not enough Human players in a multiplayer match, the other spaces will be filled with bots" |
+| **Every player customises their team flag and car, and names sponsor, car, pilot and team** | stated by the Regent |
+| **Everyone starts with the same resources; starting positions are random** | stated by the Regent |
+| **The UI is intuitive and minimal** | "it's only needed a intuitive and minimal UI" |
+| **The host may play, or stay backstage** | "the host may also be a player, but that's an option" |
+| **From backstage, the host applies race conditions and events, targeted or untargeted** | accident (a random pilot leaves the race; the race procedure stays official — the professor chose Le Mans, and apart from the car everything stays the same), wind direction and force, rain, snow, and minor events (one pilot hits another, a wheel pops out, the engine fails) "with or without an specific target" |
+| **Backstage events can come from a saved JSON queue, or be generated at random** | "when a pattern is saved, the backstage may pick queued custom events from a JSON file. it's also possible to generate random events to happen all over the race" |
+| **Backstage UI: each lap has a range of cells; pick one cell, then another, to draw the effect's range** | "the backstage pick a cell first and the other one to draw the range of an effect" |
 
 ## Earlier, still in force
 
