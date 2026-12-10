@@ -10,4 +10,4 @@ Alguns exemplos eram:
 
 Poucas opções ficavam na mão do jogador, mas as decisões de quanto aguentar e quando mudar de estratégia são o conceito principal.
 
-O projeto foi desenvolvido com WinForms utilizando .NET Core 8.0.
+O projeto é desenvolvido com WinForms sobre .NET 10.

@@ -16,7 +16,7 @@
 | version | — |
 | regency | 3.3 |
 | ledger | 0 ongoing / 0 draft / 0 review / 0 blocked / 0 backlog (updated —) |
-| last checkpoint | 2026-12-10T10:07:30+00:00 SessionEnd other |
+| last checkpoint | 2026-12-10T12:36:28+00:00 SessionEnd other |
 | STALE | 0 |
 | latest Order | — |
 <!-- /shortcuts:state -->
@@ -58,7 +58,7 @@ document leaves the reading path without leaving the repository.
 > Five lines, no more. If it does not fit in five, the rest is a document, not a shortcut, and it goes to
 > the axis it belongs to.
 
-1. `CorridaApp/CorridaApp.csproj` (old-style, `TargetFrameworkVersion` v4.8.1) is the only project: `CorridaApp/Program.cs` → `Principal` form → user controls in `CorridaApp/UserControls/`; ⟨no game core exists yet⟩
+1. `CorridaApp/CorridaApp.csproj` (SDK-style, `net10.0-windows`) is the only project: `CorridaApp/Program.cs` → `Principal` form → user controls in `CorridaApp/UserControls/`; ⟨no game core exists yet⟩
 2. ⟨what the source of truth is, and which are its projections⟩
 3. ⟨what **cannot** be the source of truth, and why⟩
 4. ⟨how the project treats the incomplete case — an error, or a question?⟩
