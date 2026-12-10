@@ -16,7 +16,7 @@
 | version | — |
 | regency | 3.3 |
 | ledger | 0 ongoing / 0 draft / 0 review / 0 blocked / 0 backlog (updated —) |
-| last checkpoint | 2026-12-10T12:36:28+00:00 SessionEnd other |
+| last checkpoint | 2026-12-10T13:14:20+00:00 SessionEnd other |
 | STALE | 0 |
 | latest Order | — |
 <!-- /shortcuts:state -->
@@ -27,7 +27,7 @@
 
 | | |
 |---|---|
-| suite | ⟨the command, and whether it is green⟩ |
+| suite | `dotnet test CorridaApp/CorridaApp.sln -p:EnableWindowsTargeting=true` — green (0 tests yet) |
 | last milestone | guidelines scaffolded with `/regency:init` (2026-12-09) |
 | next | ⟨what comes next — or a link to `.plan/`⟩ |
 
@@ -58,7 +58,7 @@ document leaves the reading path without leaving the repository.
 > Five lines, no more. If it does not fit in five, the rest is a document, not a shortcut, and it goes to
 > the axis it belongs to.
 
-1. `CorridaApp/CorridaApp.csproj` (SDK-style, `net10.0-windows`) is the only project: `CorridaApp/Program.cs` → `Principal` form → user controls in `CorridaApp/UserControls/`; ⟨no game core exists yet⟩
+1. `CorridaApp/CorridaApp.csproj` (SDK-style, `net10.0-windows`) is the UI: `CorridaApp/Program.cs` → `Principal` form → user controls in `CorridaApp/UserControls/`; the game core is `Corrida.Core/` (`net10.0`, no UI), tested by `Corrida.Core.Tests/` (xUnit)
 2. ⟨what the source of truth is, and which are its projections⟩
 3. ⟨what **cannot** be the source of truth, and why⟩
 4. ⟨how the project treats the incomplete case — an error, or a question?⟩

@@ -2,8 +2,8 @@
 
 A pit-stop resource-management racing game, first built as an Excel 2016 sheet: each lap wears car parts,
 and the core decision is how long to hold out and when to change strategy (source: `README.md`). The app is
-WinForms in `CorridaApp/` (`CorridaApp/CorridaApp.sln`); ⟨the source of truth for the game rules is not yet
-written down — the repository holds UI stubs only⟩.
+WinForms in `CorridaApp/` (`CorridaApp/CorridaApp.sln`); the game rules live in `Corrida.Core/`, tested by
+`Corrida.Core.Tests/`, and the decisions behind them in `.guidelines/.decisions/`.
 
 ## Start here — always
 
@@ -25,10 +25,12 @@ one shortcut away.
 ## Verify
 
 ```bash
-⟨the verification command⟩
+dotnet test CorridaApp/CorridaApp.sln -p:EnableWindowsTargeting=true
 ```
 
-⟨What it runs.⟩ **One step per commit, green at each one.**
+Builds the solution (`CorridaApp` WinForms on `net10.0-windows`, `Corrida.Core` and `Corrida.Core.Tests` on
+`net10.0`) and runs every test in `Corrida.Core.Tests` at once. The flag lets Linux build the Windows
+project; the WinForms app itself only runs on Windows. **One step per commit, green at each one.**
 
 ⟨If a file is generated from another, say here which is the source, which is the copy, and which command
 rebuilds it — before someone edits the copy.⟩
