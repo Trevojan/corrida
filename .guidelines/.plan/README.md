@@ -21,11 +21,9 @@ The material already exists: ⟨what is ready and usable⟩. Missing: ⟨what is
 
 | | |
 |---|---|
-| Q7 | **Approve the ladder below** (proposed by the agent, 2026-12-10; not a norm until approved). Blocks the just-in-time run. |
-| Q8 | **Create the `plumbing` branch** for just-in-time drafts (DRAFT/UNVERIFIED, verified later by normal passes). The run's rules forbid creating it without the Regent's explicit word. Blocks the just-in-time run. |
-| Q9 | **Local multiplayer transport** — the Regent left the choice to the agent. Proposal: TCP with JSON messages, host found by UDP broadcast on the LAN; the host runs the authoritative race. Blocks M04 only. |
+| — | none open |
 
-### Proposed ladder (awaiting Q7)
+### The ladder (approved by the Regent 2026-12-10)
 
 Every number the rules need lives in one tunable table (`M01.S02.T01`); a just-in-time run fills it with
 gameplay-first values, logged as `assumed` for the Regent to review.
@@ -37,9 +35,9 @@ gameplay-first values, logged as `assumed` for the Regent to review.
   - S04 Bots — T01 bot box strategy
 - **M02 — Backstage events (core)** — S01 event model and effects (accident, wind, rain, snow, collision, wheel loss, engine failure; targeted or not; lap-cell ranges) · S02 JSON event queue · S03 random event generator
 - **M03 — WinForms UI in pt-BR** — replaces the CRUD screens: setup with the colour-changing SVG car, race screen with "Próxima rodada", backstage lap-cell grid
-- **M04 — Local multiplayer** — host / join, bots fill empty seats, host may stay backstage (waits on Q9)
+- **M04 — Local multiplayer** — host / join, bots fill empty seats, host may stay backstage; TCP + JSON, LAN discovery, host-authoritative, join key of at least 4 digits
 
-**Proposed just-in-time range:** `M01.S01.T01 → M02.S03.T01` — the whole core, which the test module can cover.
+**Just-in-time range:** `M01.S01.T01 → M02.S03.T01` — the whole core, which the test module can cover.
 
 ## Put off by decision, not by oversight
 

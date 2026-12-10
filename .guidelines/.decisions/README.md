@@ -27,6 +27,9 @@ Decided by the Regent in the cloud session of 2026-12-10. Each line quotes the R
 
 | decision | reason |
 |---|---|
+| **The M01–M04 ladder in `.plan/` is the work order** (answers Q7) | "yes!" |
+| **Create `plumbing` for the just-in-time drafts** (answers Q8) | "good idea, do it" |
+| **Local multiplayer: TCP + JSON, LAN discovery, host-authoritative, joined with a key of at least 4 digits** (answers Q9) | "good, but also would be cool, even if simple, a key of at least 4 digits so the classroom wouldn't be invaded by un-welcomed players" |
 | **Target .NET 10, the latest available** (answers Q1) | "we'll just the latest we can" |
 | **The game core moves out of WinForms, into its own library with tests** (answers Q2) | "yes, it's part of _ORBITAL. chances are inevitable" |
 | **Rule numbers are ours, valuing gameplay; real race statistics only inform them** (answers Q3) | "i would like to set the values based on actual races statistics, but only for making it more functional. the numbers may be our choice, valorising gameplay" |
