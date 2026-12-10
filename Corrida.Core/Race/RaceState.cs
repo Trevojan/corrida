@@ -1,3 +1,4 @@
+using System.Collections.ObjectModel;
 using Corrida.Core.Domain;
 using Corrida.Core.Rules;
 
@@ -26,7 +27,8 @@ public sealed record RoundModifiers(TrackConditions? Conditions, IReadOnlyDictio
     public static RoundModifiers None { get; } = new(null, new Dictionary<TeamId, TeamIncident>());
 
     public IReadOnlyDictionary<TeamId, TeamIncident> Incidents { get; init; } =
-        new Dictionary<TeamId, TeamIncident>(Incidents ?? throw new ArgumentNullException(nameof(Incidents)));
+        new ReadOnlyDictionary<TeamId, TeamIncident>(
+            new Dictionary<TeamId, TeamIncident>(Incidents ?? throw new ArgumentNullException(nameof(Incidents))));
 }
 
 public sealed record RaceSetup(RulesTable Rules, IReadOnlyList<TeamIdentity> Teams, TrackConditions StartingConditions)
