@@ -257,6 +257,23 @@
       "assumed": [
         "see CONTRACT.md 'Assumed' — every line awaits the Regent"
       ]
+    },
+    {
+      "id": "M02.S03.T01",
+      "title": "random event generator",
+      "state": "draft",
+      "who": "DV",
+      "since": "2026-12-10",
+      "where": [
+        "branch:plumbing",
+        "Corrida.Core/Events/RandomEventGenerator.cs",
+        "pass:jit-2026-12-10-1"
+      ],
+      "next": "/regency:team M02.S03.T01 — verifying pass (tests, fresh QA, mutation)",
+      "source": ".guidelines/.shortcuts/.virtual/speed/jit-2026-12-10-1/CONTRACT.md",
+      "assumed": [
+        "see CONTRACT.md 'Assumed' — every line awaits the Regent"
+      ]
     }
   ]
 }
