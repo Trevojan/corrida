@@ -27,6 +27,12 @@ Decided by the Regent in the cloud session of 2026-12-10. Each line quotes the R
 
 | decision | reason |
 |---|---|
+| **Target .NET 10, the latest available** (answers Q1) | "we'll just the latest we can" |
+| **The game core moves out of WinForms, into its own library with tests** (answers Q2) | "yes, it's part of _ORBITAL. chances are inevitable" |
+| **Rule numbers are ours, valuing gameplay; real race statistics only inform them** (answers Q3) | "i would like to set the values based on actual races statistics, but only for making it more functional. the numbers may be our choice, valorising gameplay" |
+| **Multiplayer is local; the agent picks the networking** (answers Q4) | "local! dunno almost any shit about networking, though. i trust in you!" |
+| **The CRUD screens are replaced; the car is a simple SVG whose colours change** (answers Q5) | "replace. the car isn't the same, but the simple SVG changing colours is a very good idea" |
+| **A test module, run all at once; build the core with Regency's just-in-time mode** (answers Q6) | "let's make a module for tests and run it all at once. this is the JIT programming Regency have, and now it's a good moment to put it to use" |
 | **The game ships in Brazilian Portuguese first** | "the game must be in Brazilian Portuguese at first" |
 | **Purpose: open and accessible, keeping the task's cathartic difficulty** | born from a resource-management class; "i aim to let this game open and accessible while endorsing the cathartic difficulty of this task. i hope players of all ages see fun in it" |
 | **The game is turn-based: a "next round" button advances the state** | "the game is almost static, and the player may have to click on a next round button to advance the state" |
