@@ -15,7 +15,7 @@
         "Corrida.Core.Tests/Domain/WeatherTests.cs",
         "pass:jit-2026-12-10-1"
       ],
-      "next": "Regent approves -> Close commit with Verified-Draft: M01.S01.T01 (24 tests green, 12/12 mutants killed)",
+      "next": "Regent approves -> Close commit with Verified-Draft: M01.S01.T01 (22 test cases green, 12/12 mutants killed)",
       "source": ".guidelines/.shortcuts/.virtual/speed/jit-2026-12-10-1/CONTRACT.md",
       "assumed": [
         "see CONTRACT.md 'Assumed' — every line awaits the Regent"
