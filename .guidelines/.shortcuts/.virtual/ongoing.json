@@ -1,7 +1,7 @@
 {
   "_about": "The agents' work: the first peek on returning to this repository. It points, never copies. See .virtual/README.md.",
   "schema": 1,
-  "updated": "2026-12-17",
+  "updated": "2026-12-22",
   "items": [
     {
       "id": "M01.S01.T01",
@@ -24,15 +24,16 @@
     {
       "id": "M01.S01.T02",
       "title": "wheel set with wear and distance",
-      "state": "draft",
-      "who": "DV",
-      "since": "2026-12-10",
+      "state": "review",
+      "who": "QA",
+      "since": "2026-12-22",
       "where": [
-        "branch:plumbing",
+        "branch:cloud",
         "Corrida.Core/Domain/WheelSet.cs",
+        "Corrida.Core.Tests/Domain/WheelSetTests.cs",
         "pass:jit-2026-12-10-1"
       ],
-      "next": "/regency:team M01.S01.T02 — verifying pass (tests, fresh QA, mutation)",
+      "next": "Regent approves -> Close commit with Verified-Draft: M01.S01.T02 (31 test cases green, 29/29 mutants killed)",
       "source": ".guidelines/.shortcuts/.virtual/speed/jit-2026-12-10-1/CONTRACT.md",
       "assumed": [
         "see CONTRACT.md 'Assumed' — every line awaits the Regent"
