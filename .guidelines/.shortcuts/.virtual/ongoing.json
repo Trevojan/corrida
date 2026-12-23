@@ -6,16 +6,16 @@
     {
       "id": "M01.S01.T01",
       "title": "weather, wheel types, wind, track conditions",
-      "state": "review",
-      "who": "QA",
-      "since": "2026-12-17",
+      "state": "done",
+      "who": "Regent",
+      "since": "2026-12-18",
       "where": [
         "branch:cloud",
         "Corrida.Core/Domain/Weather.cs",
         "Corrida.Core.Tests/Domain/WeatherTests.cs",
         "pass:jit-2026-12-10-1"
       ],
-      "next": "Regent approves -> Close commit with Verified-Draft: M01.S01.T01 (22 test cases green, 12/12 mutants killed)",
+      "next": "remove at the next handoff (version control is the record)",
       "source": ".guidelines/.shortcuts/.virtual/speed/jit-2026-12-10-1/CONTRACT.md",
       "assumed": [
         "see CONTRACT.md 'Assumed' — every line awaits the Regent"
