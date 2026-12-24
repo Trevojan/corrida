@@ -14,3 +14,5 @@ Written by the gating QA; applied by the next wave's DV before its own card.
   - `Car`: a null `Mounted` or `Resources` -> `ArgumentNullException`, in the constructor and in a `with` expression.
   - `WheelStock.Of`: an undefined `WheelType` key -> `ArgumentOutOfRangeException`, whatever its count.
   - `CarResources`: `fuelLiters` that is NaN or infinite -> `ArgumentOutOfRangeException` (constructor and `WithFuel`).
+- From the verifying pass of M01.S01.T04, decided by the Regent on 2026-12-24:
+  - `TeamIdentity`: an unset `id` (`default(TeamId)`) -> `ArgumentOutOfRangeException`.

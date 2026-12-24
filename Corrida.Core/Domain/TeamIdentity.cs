@@ -46,6 +46,11 @@ public sealed record TeamIdentity
 {
     public TeamIdentity(TeamId id, string teamName, string pilotName, string sponsorName, string carName, TeamColours colours)
     {
+        if (id == default)
+        {
+            throw new ArgumentOutOfRangeException(nameof(id), id, "Team id must be set.");
+        }
+
         ArgumentNullException.ThrowIfNull(colours);
 
         Id = id;

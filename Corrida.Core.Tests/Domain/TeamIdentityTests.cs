@@ -173,6 +173,16 @@ public sealed class TeamIdentityTests
     }
 
     [Fact]
+    public void Identity_refuses_an_unset_id()
+    {
+        var error = Assert.Throws<ArgumentOutOfRangeException>(
+            () => new TeamIdentity(default, "Team", "Pilot", "Sponsor", "Car", Colours));
+
+        Assert.Equal("id", error.ParamName);
+        Assert.Equal(default(TeamId), error.ActualValue);
+    }
+
+    [Fact]
     public void Identity_refuses_null_colours()
     {
         var error = Assert.Throws<ArgumentNullException>(
