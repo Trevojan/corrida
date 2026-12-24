@@ -10,3 +10,7 @@ Written by the gating QA; applied by the next wave's DV before its own card.
 ## Contract amendments (CONTRACT.md is written once; amendments live here)
 
 - From FX-8-1: `BoxService.Check` reads "`RefuelLiters` < 0 **or NaN** -> `NegativeRefuel`". **Assumed**, for the Regent: NaN refuel -> rejected as `NegativeRefuel`.
+- From the verifying pass of M01.S01.T03, decided by the Regent on 2026-12-24:
+  - `Car`: a null `Mounted` or `Resources` -> `ArgumentNullException`, in the constructor and in a `with` expression.
+  - `WheelStock.Of`: an undefined `WheelType` key -> `ArgumentOutOfRangeException`, whatever its count.
+  - `CarResources`: `fuelLiters` that is NaN or infinite -> `ArgumentOutOfRangeException` (constructor and `WithFuel`).

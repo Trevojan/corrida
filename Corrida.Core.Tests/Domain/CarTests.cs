@@ -69,6 +69,19 @@ public sealed class WheelStockTests
         Assert.Equal("counts", error.ParamName);
     }
 
+    [Theory]
+    [InlineData(-1, 4)]
+    [InlineData(3, 4)]
+    [InlineData(3, 0)]
+    public void Of_refuses_an_undefined_type(int type, int count)
+    {
+        var counts = new Dictionary<WheelType, int> { [WheelType.A] = 1, [(WheelType)type] = count };
+
+        var error = Assert.Throws<ArgumentOutOfRangeException>(() => WheelStock.Of(counts));
+
+        Assert.Equal("counts", error.ParamName);
+    }
+
     [Fact]
     public void Of_refuses_null()
     {
@@ -150,7 +163,8 @@ public sealed class CarResourcesTests
     [InlineData(-0.0001)]
     [InlineData(double.NaN)]
     [InlineData(double.NegativeInfinity)]
-    public void Negative_fuel_is_refused(double fuel)
+    [InlineData(double.PositiveInfinity)]
+    public void Negative_or_infinite_fuel_is_refused(double fuel)
     {
         var resources = new CarResources(10, TwoB);
 
@@ -280,6 +294,18 @@ public sealed class CarTests
         var error = Assert.Throws<ArgumentNullException>(() => new Car(Wheels, null!, Effort.Normal));
 
         Assert.Equal("Resources", error.ParamName);
+    }
+
+    [Fact]
+    public void With_refuses_null_parts()
+    {
+        var car = new Car(Wheels, Resources, Effort.Normal);
+
+        var mounted = Assert.Throws<ArgumentNullException>(() => car with { Mounted = null! });
+        var resources = Assert.Throws<ArgumentNullException>(() => car with { Resources = null! });
+
+        Assert.Equal("Mounted", mounted.ParamName);
+        Assert.Equal("Resources", resources.ParamName);
     }
 
     [Fact]

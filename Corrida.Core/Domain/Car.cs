@@ -22,6 +22,11 @@ public sealed class WheelStock : IEquatable<WheelStock>
 
         foreach (var pair in counts)
         {
+            if (!Enum.IsDefined(pair.Key))
+            {
+                throw new ArgumentOutOfRangeException(nameof(counts), pair.Key, "Wheel type must be a defined one.");
+            }
+
             if (pair.Value < 0)
             {
                 throw new ArgumentOutOfRangeException(nameof(counts), pair.Value, "Wheel set count must not be negative.");
@@ -96,9 +101,9 @@ public sealed record CarResources
 {
     public CarResources(double fuelLiters, WheelStock stock)
     {
-        if (!(fuelLiters >= 0))
+        if (!(fuelLiters >= 0 && double.IsFinite(fuelLiters)))
         {
-            throw new ArgumentOutOfRangeException(nameof(fuelLiters), fuelLiters, "Fuel must not be negative.");
+            throw new ArgumentOutOfRangeException(nameof(fuelLiters), fuelLiters, "Fuel must be finite and not negative.");
         }
 
         ArgumentNullException.ThrowIfNull(stock);
@@ -133,7 +138,15 @@ public sealed record CarResources
 
 public sealed record Car(WheelSet Mounted, CarResources Resources, Effort Effort)
 {
-    public WheelSet Mounted { get; init; } = Mounted ?? throw new ArgumentNullException(nameof(Mounted));
+    public WheelSet Mounted
+    {
+        get;
+        init => field = value ?? throw new ArgumentNullException(nameof(Mounted));
+    } = Mounted ?? throw new ArgumentNullException(nameof(Mounted));
 
-    public CarResources Resources { get; init; } = Resources ?? throw new ArgumentNullException(nameof(Resources));
+    public CarResources Resources
+    {
+        get;
+        init => field = value ?? throw new ArgumentNullException(nameof(Resources));
+    } = Resources ?? throw new ArgumentNullException(nameof(Resources));
 }
