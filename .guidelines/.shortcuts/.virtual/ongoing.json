@@ -1,7 +1,7 @@
 {
   "_about": "The agents' work: the first peek on returning to this repository. It points, never copies. See .virtual/README.md.",
   "schema": 1,
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "items": [
     {
       "id": "M01.S01.T01",
@@ -78,15 +78,16 @@
     {
       "id": "M01.S02.T01",
       "title": "rules table with gameplay defaults",
-      "state": "draft",
-      "who": "DV",
-      "since": "2026-12-10",
+      "state": "review",
+      "who": "QA",
+      "since": "2026-12-25",
       "where": [
-        "branch:plumbing",
+        "branch:cloud",
         "Corrida.Core/Rules/RulesTable.cs",
+        "Corrida.Core.Tests/Rules/RulesTableTests.cs",
         "pass:jit-2026-12-10-1"
       ],
-      "next": "/regency:team M01.S02.T01 — verifying pass (tests, fresh QA, mutation)",
+      "next": "Regent approves -> Close commit with Verified-Draft: M01.S02.T01 (88 test cases green, 118/118 mutants killed)",
       "source": ".guidelines/.shortcuts/.virtual/speed/jit-2026-12-10-1/CONTRACT.md",
       "assumed": [
         "see CONTRACT.md 'Assumed' — every line awaits the Regent"
