@@ -101,7 +101,7 @@ public sealed record RulesTable
 
     public double OffWeatherWearMultiplier { get; init; } = 1.5;
 
-    public double WindowMissPaceFactor { get; init; } = 1.04;
+    public double WindowMissPaceFactor { get; init; } = 1.02;
 
     public double WearPacePenalty { get; init; } = 0.10;
 

@@ -16,3 +16,5 @@ Written by the gating QA; applied by the next wave's DV before its own card.
   - `CarResources`: `fuelLiters` that is NaN or infinite -> `ArgumentOutOfRangeException` (constructor and `WithFuel`).
 - From the verifying pass of M01.S01.T04, decided by the Regent on 2026-12-24:
   - `TeamIdentity`: an unset `id` (`default(TeamId)`) -> `ArgumentOutOfRangeException`.
+- From the verifying pass of M01.S02.T02, decided by the Regent on 2026-12-26:
+  - `RulesTable.WindowMissPaceFactor`: the default is 1.02 (rules table defaults, and "each miss" in **Assumed**), so Push on type A pays on a short stint.

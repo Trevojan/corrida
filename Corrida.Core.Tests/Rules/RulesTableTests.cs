@@ -32,7 +32,7 @@ public sealed class RulesTableDefaultsTests
         { "StartingWheelType", WheelType.C },
         { "StartingEffort", Effort.Normal },
         { "OffWeatherWearMultiplier", 1.5 },
-        { "WindowMissPaceFactor", 1.04 },
+        { "WindowMissPaceFactor", 1.02 },
         { "WearPacePenalty", 0.10 },
         { "ScrappedPaceMultiplier", 1.5 },
         { "FuelPerLapLiters", 8.0 },

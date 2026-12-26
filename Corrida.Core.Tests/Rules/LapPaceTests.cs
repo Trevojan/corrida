@@ -10,20 +10,20 @@ public sealed class LapPaceDefaultsTests
     [Theory]
     [InlineData(WheelType.A, Weather.Dry, Effort.Conserve, 240.24)]
     [InlineData(WheelType.A, Weather.Dry, Effort.Normal, 231.0)]
-    [InlineData(WheelType.A, Weather.Dry, Effort.Push, 233.0328)]
+    [InlineData(WheelType.A, Weather.Dry, Effort.Push, 228.5514)]
     [InlineData(WheelType.A, Weather.Rain, Effort.Conserve, 235.872)]
     [InlineData(WheelType.A, Weather.Rain, Effort.Normal, 226.8)]
-    [InlineData(WheelType.A, Weather.Rain, Effort.Push, 228.79584)]
+    [InlineData(WheelType.A, Weather.Rain, Effort.Push, 224.39592)]
     [InlineData(WheelType.A, Weather.Snow, Effort.Conserve, 251.16)]
     [InlineData(WheelType.A, Weather.Snow, Effort.Normal, 241.5)]
-    [InlineData(WheelType.A, Weather.Snow, Effort.Push, 243.6252)]
-    [InlineData(WheelType.B, Weather.Dry, Effort.Conserve, 240.76416)]
+    [InlineData(WheelType.A, Weather.Snow, Effort.Push, 238.9401)]
+    [InlineData(WheelType.B, Weather.Dry, Effort.Conserve, 236.13408)]
     [InlineData(WheelType.B, Weather.Dry, Effort.Normal, 222.6)]
     [InlineData(WheelType.B, Weather.Dry, Effort.Push, 215.922)]
-    [InlineData(WheelType.B, Weather.Rain, Effort.Conserve, 249.8496)]
+    [InlineData(WheelType.B, Weather.Rain, Effort.Conserve, 245.0448)]
     [InlineData(WheelType.B, Weather.Rain, Effort.Normal, 231.0)]
     [InlineData(WheelType.B, Weather.Rain, Effort.Push, 224.07)]
-    [InlineData(WheelType.B, Weather.Snow, Effort.Conserve, 295.2768)]
+    [InlineData(WheelType.B, Weather.Snow, Effort.Conserve, 289.5984)]
     [InlineData(WheelType.B, Weather.Snow, Effort.Normal, 273.0)]
     [InlineData(WheelType.B, Weather.Snow, Effort.Push, 264.81)]
     [InlineData(WheelType.C, Weather.Dry, Effort.Conserve, 218.4)]
@@ -45,9 +45,9 @@ public sealed class LapPaceDefaultsTests
 
     [Fact]
     public void Every_factor_multiplies_the_others() =>
-        // 210 x 1.10 (B, Rain) x 1.04 (Conserve) x 1.04 (speed) x 1.04 (distance) x 1.05 (wear) x 1.025 (wind)
+        // 210 x 1.10 (B, Rain) x 1.04 (Conserve) x 1.02 (speed) x 1.02 (distance) x 1.05 (wear) x 1.025 (wind)
         LapPaceCase.AssertSeconds(
-            279.65665728,
+            269.00405532,
             LapPaceCase.Car(WheelType.B, wear: 0.5, distanceKm: 0, Effort.Conserve),
             new TrackConditions(Weather.Rain, new Wind(WindDirection.Headwind, 0.5)),
             RulesTable.Default);
