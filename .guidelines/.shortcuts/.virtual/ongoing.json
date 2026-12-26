@@ -96,8 +96,8 @@
     {
       "id": "M01.S02.T02",
       "title": "lap pace",
-      "state": "review",
-      "who": "QA",
+      "state": "done",
+      "who": "Regent",
       "since": "2026-12-26",
       "where": [
         "branch:cloud",
@@ -105,7 +105,7 @@
         "Corrida.Core.Tests/Rules/LapPaceTests.cs",
         "pass:jit-2026-12-10-1"
       ],
-      "next": "Regent approves -> Close commit with Verified-Draft: M01.S02.T02 (59 test cases green, 68/68 mutants killed)",
+      "next": "remove at the next handoff (version control is the record)",
       "source": ".guidelines/.shortcuts/.virtual/speed/jit-2026-12-10-1/CONTRACT.md",
       "assumed": [
         "see CONTRACT.md 'Assumed' — every line awaits the Regent"
