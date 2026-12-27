@@ -1,0 +1,233 @@
+{
+  "project": "corrida",
+  "root": "Registry",
+  "prompt": "please, add the necessary context in \".guidleines/.sources/\" to init the registry app in each of the current ongoing repositories of the project.",
+  "catalogues": {
+    "rules": {
+      "title": "Race rules",
+      "description": "The numbers a race runs on",
+      "tables": {
+        "wheels": {
+          "title": "Wheels",
+          "prefix": "whe",
+          "fields": [
+            {
+              "key": "name",
+              "required": true
+            },
+            {
+              "key": "base_wear",
+              "label": "Wear per lap",
+              "type": "number"
+            },
+            {
+              "key": "speed_min",
+              "label": "Speed from (km/h)",
+              "type": "number"
+            },
+            {
+              "key": "speed_max",
+              "label": "Speed to (km/h)",
+              "type": "number"
+            },
+            {
+              "key": "distance_min",
+              "label": "Distance from (km)",
+              "type": "number"
+            },
+            {
+              "key": "distance_max",
+              "label": "Distance to (km)",
+              "type": "number"
+            },
+            {
+              "key": "stock",
+              "label": "Starting stock",
+              "type": "number"
+            },
+            {
+              "key": "status",
+              "type": "choice",
+              "options": {
+                "draft": "Draft",
+                "set": "Set"
+              },
+              "help": "Set: decided by the Regent"
+            },
+            {
+              "key": "source",
+              "help": "The document or decision it comes from"
+            }
+          ]
+        },
+        "grip": {
+          "title": "Grip",
+          "prefix": "gri",
+          "inside": "wheel",
+          "fields": [
+            {
+              "key": "wheel",
+              "type": "link",
+              "to": "wheels",
+              "required": true
+            },
+            {
+              "key": "weather",
+              "type": "choice",
+              "options": [
+                "Dry",
+                "Rain",
+                "Snow"
+              ],
+              "required": true
+            },
+            {
+              "key": "factor",
+              "type": "number",
+              "help": "Multiplies the lap time; lower is faster"
+            }
+          ]
+        },
+        "efforts": {
+          "title": "Efforts",
+          "prefix": "eff",
+          "fields": [
+            {
+              "key": "name",
+              "required": true
+            },
+            {
+              "key": "time",
+              "label": "Time factor",
+              "type": "number"
+            },
+            {
+              "key": "wear",
+              "label": "Wear factor",
+              "type": "number"
+            },
+            {
+              "key": "fuel",
+              "label": "Fuel factor",
+              "type": "number"
+            },
+            {
+              "key": "speed",
+              "label": "Nominal speed (km/h)",
+              "type": "number"
+            },
+            {
+              "key": "status",
+              "type": "choice",
+              "options": {
+                "draft": "Draft",
+                "set": "Set"
+              },
+              "help": "Set: decided by the Regent"
+            },
+            {
+              "key": "source",
+              "help": "The document or decision it comes from"
+            }
+          ]
+        },
+        "settings": {
+          "title": "Settings",
+          "prefix": "set",
+          "fields": [
+            {
+              "key": "name",
+              "required": true
+            },
+            {
+              "key": "value",
+              "type": "number"
+            },
+            {
+              "key": "unit"
+            },
+            {
+              "key": "meaning",
+              "type": "long"
+            },
+            {
+              "key": "status",
+              "type": "choice",
+              "options": {
+                "draft": "Draft",
+                "set": "Set"
+              },
+              "help": "Set: decided by the Regent"
+            },
+            {
+              "key": "source",
+              "help": "The document or decision it comes from"
+            }
+          ]
+        }
+      }
+    },
+    "events": {
+      "title": "Race events",
+      "description": "What the host can send into a race",
+      "tables": {
+        "events": {
+          "title": "Events",
+          "prefix": "evt",
+          "group": "kind",
+          "fields": [
+            {
+              "key": "name",
+              "required": true
+            },
+            {
+              "key": "kind",
+              "type": "choice",
+              "options": {
+                "Accident": "Accident",
+                "Wind": "Wind",
+                "Rain": "Rain",
+                "Snow": "Snow",
+                "Collision": "Collision",
+                "WheelLoss": "Wheel loss",
+                "EngineFailure": "Engine failure"
+              }
+            },
+            {
+              "key": "target",
+              "type": "choice",
+              "options": [
+                "Everyone",
+                "One team",
+                "Either"
+              ]
+            },
+            {
+              "key": "effect",
+              "type": "long"
+            },
+            {
+              "key": "wheels",
+              "label": "Wheels it favours",
+              "type": "links",
+              "to": "rules/wheels"
+            },
+            {
+              "key": "status",
+              "type": "choice",
+              "options": {
+                "draft": "Draft",
+                "set": "Set"
+              },
+              "help": "Set: decided by the Regent"
+            },
+            {
+              "key": "source",
+              "help": "The document or decision it comes from"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

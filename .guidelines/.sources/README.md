@@ -13,6 +13,7 @@
 
 | file | subject | decided |
 |---|---|---|
+| [`registry/`](registry/README.md) | the content registry: what it would hold here and how to start it | content that suits a catalogue is written there and never in a new editor |
 | ⟨`NAME.md`⟩ | ⟨subject⟩ | ⟨what changed in the project because of it⟩ |
 
 ## External references, by subject
