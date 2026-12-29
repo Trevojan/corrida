@@ -22,3 +22,7 @@ Written by the gating QA; applied by the next wave's DV before its own card.
   - `HasFuelForLap`: a tank short of `FuelForLap` by at most 1e-9 L, the rounding left by burning lap by lap, still
     runs the lap, and `Apply` then empties it. The tolerance is a rounding guard, not a game number, so it lives in
     `LapConsumption.cs` and not in `RulesTable`.
+- From the verifying pass of M01.S02.T01, decided by the Regent on 2026-12-29. `RulesTable` checks every value on the way in, in an initialiser and in a `with` expression, and names the property:
+  - a number that is negative, NaN or infinite, on its own or inside a collection -> `ArgumentOutOfRangeException`; 0 is allowed;
+  - a window whose `Min` is above its `Max` -> `ArgumentOutOfRangeException`; `Min` equal to `Max` is allowed;
+  - a null `WheelProfile` or `EffortProfile` -> `ArgumentException`.

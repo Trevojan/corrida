@@ -284,3 +284,152 @@ public sealed class RulesTableTests
     private static void AssertRefused(string name, Func<object?> act) =>
         Assert.Equal(name, Assert.Throws<ArgumentNullException>(act).ParamName);
 }
+
+/// <summary>M01.S02.T01 — impossible values are refused by name (FIX-NOTES.md, contract amendments).</summary>
+public sealed class RulesTableRefusalTests
+{
+    private static readonly double[] ImpossibleNumbers =
+        [-0.001, double.NaN, double.PositiveInfinity, double.NegativeInfinity];
+
+    private static readonly WheelProfile Wheel = new(0.05, new Window(1, 2), new Window(3, 4));
+
+    private static readonly EffortProfile Effort = new(1, 1, 1, 200);
+
+    public static TheoryData<string> ScalarsOf(Type type)
+    {
+        var names = new TheoryData<string>();
+        foreach (var property in typeof(RulesTable).GetProperties().Where(property => property.PropertyType == type))
+        {
+            names.Add(property.Name);
+        }
+
+        return names;
+    }
+
+    public static TheoryData<WheelProfile> ImpossibleWheels
+    {
+        get
+        {
+            var profiles = new TheoryData<WheelProfile>
+            {
+                null!,
+                Wheel with { SpeedWindowKmh = new Window(2, 1) },
+                Wheel with { DistanceWindowKm = new Window(4, 3) },
+            };
+            foreach (var number in ImpossibleNumbers)
+            {
+                profiles.Add(Wheel with { BaseWearPerLap = number });
+                profiles.Add(Wheel with { SpeedWindowKmh = new Window(number, 2) });
+                profiles.Add(Wheel with { SpeedWindowKmh = new Window(1, number) });
+                profiles.Add(Wheel with { DistanceWindowKm = new Window(number, 4) });
+                profiles.Add(Wheel with { DistanceWindowKm = new Window(3, number) });
+            }
+
+            return profiles;
+        }
+    }
+
+    public static TheoryData<EffortProfile> ImpossibleEfforts
+    {
+        get
+        {
+            var profiles = new TheoryData<EffortProfile> { null! };
+            foreach (var number in ImpossibleNumbers)
+            {
+                profiles.Add(Effort with { TimeFactor = number });
+                profiles.Add(Effort with { WearFactor = number });
+                profiles.Add(Effort with { FuelFactor = number });
+                profiles.Add(Effort with { NominalSpeedKmh = number });
+            }
+
+            return profiles;
+        }
+    }
+
+    [Theory]
+    [MemberData(nameof(ScalarsOf), typeof(double))]
+    public void A_decimal_rule_is_finite_and_not_negative(string property)
+    {
+        Assert.All(ImpossibleNumbers, number => AssertRefused(property, () => Set(property, number)));
+        Assert.Equal(0.0, Set(property, 0.0));
+        Assert.Equal(12.5, Set(property, 12.5));
+    }
+
+    [Theory]
+    [MemberData(nameof(ScalarsOf), typeof(int))]
+    public void A_whole_rule_is_not_negative(string property)
+    {
+        AssertRefused(property, () => Set(property, -1));
+        Assert.Equal(0, Set(property, 0));
+        Assert.Equal(12, Set(property, 12));
+    }
+
+    [Fact]
+    public void Starting_stock_refuses_a_negative_count() => AssertRefused(
+        "StartingStock",
+        () => RulesTable.Default with { StartingStock = new Dictionary<WheelType, int> { [WheelType.B] = -1 } });
+
+    [Fact]
+    public void Grip_refuses_an_impossible_factor() => Assert.All(ImpossibleNumbers, number => AssertRefused(
+        "Grip",
+        () => RulesTable.Default with
+        {
+            Grip = new Dictionary<(WheelType, Weather), double> { [(WheelType.A, Weather.Dry)] = number },
+        }));
+
+    [Fact]
+    public void Position_points_refuse_a_negative_entry() =>
+        AssertRefused("PositionPoints", () => RulesTable.Default with { PositionPoints = [5, -1] });
+
+    [Theory]
+    [MemberData(nameof(ImpossibleWheels))]
+    public void Wheels_refuse_an_impossible_profile(WheelProfile profile) => AssertRefused(
+        "Wheels",
+        () => RulesTable.Default with
+        {
+            Wheels = new Dictionary<WheelType, WheelProfile> { [WheelType.A] = Wheel, [WheelType.B] = profile },
+        });
+
+    [Theory]
+    [MemberData(nameof(ImpossibleEfforts))]
+    public void Efforts_refuse_an_impossible_profile(EffortProfile profile) => AssertRefused(
+        "Efforts",
+        () => RulesTable.Default with
+        {
+            Efforts = new Dictionary<Effort, EffortProfile>
+            {
+                [Core.Domain.Effort.Normal] = Effort,
+                [Core.Domain.Effort.Push] = profile,
+            },
+        });
+
+    [Fact]
+    public void Zero_and_a_window_of_one_point_are_allowed()
+    {
+        var wheel = new WheelProfile(0, new Window(0, 0), new Window(5, 5));
+        var effort = new EffortProfile(0, 0, 0, 0);
+        var rules = RulesTable.Default with
+        {
+            StartingStock = new Dictionary<WheelType, int> { [WheelType.A] = 0 },
+            Grip = new Dictionary<(WheelType, Weather), double> { [(WheelType.A, Weather.Dry)] = 0 },
+            Wheels = new Dictionary<WheelType, WheelProfile> { [WheelType.A] = wheel },
+            Efforts = new Dictionary<Effort, EffortProfile> { [Core.Domain.Effort.Normal] = effort },
+            PositionPoints = [0],
+        };
+
+        Assert.Equal(wheel, rules.Wheel(WheelType.A));
+        Assert.Equal(effort, rules.EffortOf(Core.Domain.Effort.Normal));
+    }
+
+    /// <summary>Runs the property's init accessor on a copy, as `with` does, and reads the value back.</summary>
+    private static object? Set(string property, object value)
+    {
+        var rules = RulesTable.Default with { };
+        var info = typeof(RulesTable).GetProperty(property)!;
+        info.SetValue(rules, value, BindingFlags.DoNotWrapExceptions, null, null, null);
+        return info.GetValue(rules);
+    }
+
+    private static void AssertRefused(string name, Func<object?> act) =>
+        Assert.Equal(name, Assert.ThrowsAny<ArgumentException>(act).ParamName);
+}
