@@ -1,7 +1,7 @@
 {
   "_about": "The agents' work: the first peek on returning to this repository. It points, never copies. See .virtual/README.md.",
   "schema": 1,
-  "updated": "2026-12-26",
+  "updated": "2026-12-29",
   "items": [
     {
       "id": "M01.S01.T01",
@@ -114,15 +114,16 @@
     {
       "id": "M01.S02.T03",
       "title": "wear and fuel per lap",
-      "state": "draft",
-      "who": "DV",
-      "since": "2026-12-10",
+      "state": "review",
+      "who": "QA",
+      "since": "2026-12-29",
       "where": [
-        "branch:plumbing",
+        "branch:cloud",
         "Corrida.Core/Rules/LapConsumption.cs",
+        "Corrida.Core.Tests/Rules/LapConsumptionTests.cs",
         "pass:jit-2026-12-10-1"
       ],
-      "next": "/regency:team M01.S02.T03 — verifying pass (tests, fresh QA, mutation)",
+      "next": "Regent approves -> Close commit with Verified-Draft: M01.S02.T03 (58 test cases green, 87/91 mutants killed, the other 4 equivalent); open doubt: rounding in HasFuelForLap",
       "source": ".guidelines/.shortcuts/.virtual/speed/jit-2026-12-10-1/CONTRACT.md",
       "assumed": [
         "see CONTRACT.md 'Assumed' — every line awaits the Regent"
