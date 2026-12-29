@@ -4,6 +4,9 @@ namespace Corrida.Core.Rules;
 
 public static class LapConsumption
 {
+    /// <summary>Rounding left by burning a tank lap by lap; far below any amount of fuel a player can order.</summary>
+    private const double FuelRoundingLiters = 1e-9;
+
     public static double FuelForLap(Effort effort, RulesTable rules)
     {
         ArgumentNullException.ThrowIfNull(rules);
@@ -30,7 +33,7 @@ public static class LapConsumption
         ArgumentNullException.ThrowIfNull(car);
         ArgumentNullException.ThrowIfNull(rules);
 
-        return car.Resources.FuelLiters >= FuelForLap(car.Effort, rules);
+        return car.Resources.FuelLiters + FuelRoundingLiters >= FuelForLap(car.Effort, rules);
     }
 
     public static Car Apply(Car car, TrackConditions conditions, RulesTable rules)
@@ -43,7 +46,7 @@ public static class LapConsumption
             throw new InvalidOperationException("The car does not have the fuel for the next lap.");
         }
 
-        var fuel = FuelForLap(car.Effort, rules);
+        var fuel = Math.Min(FuelForLap(car.Effort, rules), car.Resources.FuelLiters);
         var wear = WearForLap(car, conditions, rules);
         var mounted = car.Mounted
             .WithAddedWear(wear)

@@ -51,6 +51,28 @@ public sealed class LapConsumptionDefaultsTests
                 new TrackConditions(weather, Wind.Calm),
                 RulesTable.Default));
 
+    // Burning 6.8 L or 9.2 L lap by lap leaves a rounding error, which must not cost the last lap.
+    [Theory]
+    [InlineData(Effort.Conserve, 13)]
+    [InlineData(Effort.Normal, 11)]
+    [InlineData(Effort.Push, 9)]
+    public void Fuel_for_an_exact_number_of_laps_runs_exactly_that_many(Effort effort, int mostLapsInATank)
+    {
+        for (var laps = 1; laps <= mostLapsInATank; laps++)
+        {
+            var fuel = laps * LapConsumption.FuelForLap(effort, RulesTable.Default);
+            var car = LapConsumptionCase.Car(WheelType.C, effort, fuel);
+
+            for (var lap = 1; lap <= laps; lap++)
+            {
+                car = LapConsumption.Apply(car, TrackConditions.DryCalm, RulesTable.Default);
+            }
+
+            LapConsumptionCase.AssertClose(0, car.Resources.FuelLiters);
+            Assert.False(LapConsumption.HasFuelForLap(car, RulesTable.Default));
+        }
+    }
+
     [Fact]
     public void One_lap_moves_fuel_wear_and_distance_together()
     {
@@ -126,6 +148,8 @@ public sealed class LapConsumptionFactorTests
     [Theory]
     [InlineData(Effort.Normal, 0, false)]
     [InlineData(Effort.Normal, 9.99, false)]
+    [InlineData(Effort.Normal, 9.99999999, false)]
+    [InlineData(Effort.Normal, 9.9999999999, true)]
     [InlineData(Effort.Normal, 10, true)]
     [InlineData(Effort.Normal, 11, true)]
     [InlineData(Effort.Push, 11, false)]

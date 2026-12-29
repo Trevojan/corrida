@@ -18,3 +18,7 @@ Written by the gating QA; applied by the next wave's DV before its own card.
   - `TeamIdentity`: an unset `id` (`default(TeamId)`) -> `ArgumentOutOfRangeException`.
 - From the verifying pass of M01.S02.T02, decided by the Regent on 2026-12-26:
   - `RulesTable.WindowMissPaceFactor`: the default is 1.02 (rules table defaults, and "each miss" in **Assumed**), so Push on type A pays on a short stint.
+- From the verifying pass of M01.S02.T03, decided by the Regent on 2026-12-29:
+  - `HasFuelForLap`: a tank short of `FuelForLap` by at most 1e-9 L, the rounding left by burning lap by lap, still
+    runs the lap, and `Apply` then empties it. The tolerance is a rounding guard, not a game number, so it lives in
+    `LapConsumption.cs` and not in `RulesTable`.
