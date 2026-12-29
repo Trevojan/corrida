@@ -78,16 +78,16 @@
     {
       "id": "M01.S02.T01",
       "title": "rules table with gameplay defaults",
-      "state": "review",
-      "who": "QA",
-      "since": "2026-12-25",
+      "state": "done",
+      "who": "Regent",
+      "since": "2026-12-29",
       "where": [
         "branch:cloud",
         "Corrida.Core/Rules/RulesTable.cs",
         "Corrida.Core.Tests/Rules/RulesTableTests.cs",
         "pass:jit-2026-12-10-1"
       ],
-      "next": "Regent approves -> Close commit with Verified-Draft: M01.S02.T01 (88 test cases green, 118/118 mutants killed)",
+      "next": "remove at the next handoff (version control is the record)",
       "source": ".guidelines/.shortcuts/.virtual/speed/jit-2026-12-10-1/CONTRACT.md",
       "assumed": [
         "see CONTRACT.md 'Assumed' — every line awaits the Regent"
